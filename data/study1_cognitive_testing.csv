@@ -1,0 +1,26 @@
+participant_id,group,age_or_parent,comprehension_1to5,burden_1to5,main_issue,recommended_action
+C01,Adolescent,12,4,4,Cost needs to be framed as pathway cost,Refine wording/design restriction and re-test
+C02,Adolescent,15,4,2,No major issue,Retain
+C03,Adolescent,13,5,2,No major issue,Retain
+C04,Adolescent,15,4,2,No major issue,Retain
+C05,Adolescent,15,5,1,Difference between preference and willingness needs reinforcement,Refine wording/design restriction and re-test
+C06,Adolescent,15,4,2,Four contacts feels burdensome,Refine wording/design restriction and re-test
+C07,Adolescent,12,5,3,No major issue,Retain
+C08,Adolescent,12,4,3,Four contacts feels burdensome,Refine wording/design restriction and re-test
+C09,Adolescent,12,4,1,Difference between preference and willingness needs reinforcement,Refine wording/design restriction and re-test
+C10,Adolescent,12,4,2,Difference between preference and willingness needs reinforcement,Refine wording/design restriction and re-test
+C11,Adolescent,12,4,1,No major issue,Retain
+C12,Adolescent,15,5,3,Provider category needs simpler wording,Refine wording/design restriction and re-test
+C13,Adolescent,12,5,2,Difference between preference and willingness needs reinforcement,Refine wording/design restriction and re-test
+C14,Adolescent,15,5,3,Provider category needs simpler wording,Refine wording/design restriction and re-test
+C15,Adolescent,13,4,2,Parent-sharing wording needs clarification,Refine wording/design restriction and re-test
+C16,Parent/carer,Parent,4,2,Cost needs to be framed as pathway cost,Refine wording/design restriction and re-test
+C17,Parent/carer,Parent,5,2,Cost needs to be framed as pathway cost,Refine wording/design restriction and re-test
+C18,Parent/carer,Parent,3,2,Cost needs to be framed as pathway cost,Refine wording/design restriction and re-test
+C19,Parent/carer,Parent,5,2,Difference between preference and willingness needs reinforcement,Refine wording/design restriction and re-test
+C20,Parent/carer,Parent,4,4,Cost needs to be framed as pathway cost,Refine wording/design restriction and re-test
+C21,Parent/carer,Parent,3,2,Four contacts feels burdensome,Refine wording/design restriction and re-test
+C22,Parent/carer,Parent,4,3,No major issue,Retain
+C23,Parent/carer,Parent,3,2,No major issue,Retain
+C24,Parent/carer,Parent,4,3,Parent-sharing wording needs clarification,Refine wording/design restriction and re-test
+C25,Parent/carer,Parent,4,2,Mode labels need concrete examples,Refine wording/design restriction and re-test

@@ -1,0 +1,441 @@
+dyad_id,exercise_id,status,week,minutes,synthetic_note
+S3-001,E1,Offered/not completed,0,0,Family did not commence the TAYA pathway.
+S3-002,E1,Offered/not completed,0,0,Family did not commence the TAYA pathway.
+S3-003,E1,Completed,0,10,Synthetic demonstration record.
+S3-003,E2,Completed,0,8,Synthetic demonstration record.
+S3-003,E3,Completed,0,8,Synthetic demonstration record.
+S3-003,E4,Completed,0,8,Synthetic demonstration record.
+S3-003,E5,Completed,0,10,Synthetic demonstration record.
+S3-003,E6,Completed,2,15,Brief engagement check-in completed.
+S3-003,E7,Completed,6,30,Six-week pathway review completed.
+S3-004,E1,Completed,0,10,Synthetic demonstration record.
+S3-004,E2,Completed,0,8,Synthetic demonstration record.
+S3-004,E3,Completed,0,8,Synthetic demonstration record.
+S3-004,E4,Completed,0,8,Synthetic demonstration record.
+S3-004,E5,Completed,0,10,Synthetic demonstration record.
+S3-004,E6,Completed,2,15,Brief engagement check-in completed.
+S3-004,E6,Completed,4,15,Brief engagement check-in completed.
+S3-004,E7,Completed,6,30,Six-week pathway review completed.
+S3-005,E1,Completed,0,10,Synthetic demonstration record.
+S3-005,E2,Completed,0,8,Synthetic demonstration record.
+S3-005,E3,Completed,0,8,Synthetic demonstration record.
+S3-005,E4,Completed,0,8,Synthetic demonstration record.
+S3-005,E5,Completed,0,10,Synthetic demonstration record.
+S3-005,E6,Completed,2,15,Brief engagement check-in completed.
+S3-005,E6,Completed,4,15,Brief engagement check-in completed.
+S3-005,E7,Completed,6,30,Six-week pathway review completed.
+S3-006,E1,Offered/not completed,0,0,Family did not commence the TAYA pathway.
+S3-007,E1,Offered/not completed,0,0,Family did not commence the TAYA pathway.
+S3-008,E1,Completed,0,10,Synthetic demonstration record.
+S3-008,E2,Completed,0,8,Synthetic demonstration record.
+S3-008,E3,Completed,0,8,Synthetic demonstration record.
+S3-008,E4,Completed,0,8,Synthetic demonstration record.
+S3-008,E5,Completed,0,10,Synthetic demonstration record.
+S3-008,E6,Completed,2,15,Brief engagement check-in completed.
+S3-008,E6,Completed,4,15,Brief engagement check-in completed.
+S3-008,E7,Completed,6,30,Six-week pathway review completed.
+S3-009,E1,Offered/not completed,0,0,Family did not commence the TAYA pathway.
+S3-010,E1,Offered/not completed,0,0,Family did not commence the TAYA pathway.
+S3-011,E1,Completed,0,10,Synthetic demonstration record.
+S3-011,E2,Completed,0,8,Synthetic demonstration record.
+S3-011,E3,Completed,0,8,Synthetic demonstration record.
+S3-011,E4,Completed,0,8,Synthetic demonstration record.
+S3-011,E5,Completed,0,10,Synthetic demonstration record.
+S3-011,E6,Completed,2,15,Brief engagement check-in completed.
+S3-011,E6,Completed,4,15,Brief engagement check-in completed.
+S3-011,E7,Completed,6,30,Six-week pathway review completed.
+S3-012,E1,Offered/not completed,0,0,Family did not commence the TAYA pathway.
+S3-013,E1,Completed,0,10,Synthetic demonstration record.
+S3-013,E2,Completed,0,8,Synthetic demonstration record.
+S3-013,E3,Completed,0,8,Synthetic demonstration record.
+S3-013,E4,Completed,0,8,Synthetic demonstration record.
+S3-013,E5,Completed,0,10,Synthetic demonstration record.
+S3-013,E6,Completed,2,15,Brief engagement check-in completed.
+S3-013,E6,Completed,4,15,Brief engagement check-in completed.
+S3-013,E7,Completed,6,30,Six-week pathway review completed.
+S3-014,E1,Completed,0,10,Synthetic demonstration record.
+S3-014,E2,Completed,0,8,Synthetic demonstration record.
+S3-014,E3,Completed,0,8,Synthetic demonstration record.
+S3-014,E4,Completed,0,8,Synthetic demonstration record.
+S3-014,E5,Completed,0,10,Synthetic demonstration record.
+S3-014,E6,Completed,2,15,Brief engagement check-in completed.
+S3-014,E6,Completed,4,15,Brief engagement check-in completed.
+S3-014,E7,Completed,6,30,Six-week pathway review completed.
+S3-015,E1,Completed,0,10,Synthetic demonstration record.
+S3-015,E2,Completed,0,8,Synthetic demonstration record.
+S3-015,E3,Completed,0,8,Synthetic demonstration record.
+S3-015,E4,Completed,0,8,Synthetic demonstration record.
+S3-015,E5,Completed,0,10,Synthetic demonstration record.
+S3-015,E6,Completed,2,15,Brief engagement check-in completed.
+S3-015,E7,Completed,6,30,Six-week pathway review completed.
+S3-016,E1,Completed,0,10,Synthetic demonstration record.
+S3-016,E2,Completed,0,8,Synthetic demonstration record.
+S3-016,E3,Completed,0,8,Synthetic demonstration record.
+S3-016,E4,Completed,0,8,Synthetic demonstration record.
+S3-016,E5,Completed,0,10,Synthetic demonstration record.
+S3-016,E6,Completed,2,15,Brief engagement check-in completed.
+S3-016,E6,Completed,4,15,Brief engagement check-in completed.
+S3-016,E7,Completed,6,30,Six-week pathway review completed.
+S3-017,E1,Completed,0,10,Synthetic demonstration record.
+S3-017,E2,Completed,0,8,Synthetic demonstration record.
+S3-017,E3,Completed,0,8,Synthetic demonstration record.
+S3-017,E4,Completed,0,8,Synthetic demonstration record.
+S3-017,E5,Completed,0,10,Synthetic demonstration record.
+S3-017,E6,Completed,2,15,Brief engagement check-in completed.
+S3-017,E6,Completed,4,15,Brief engagement check-in completed.
+S3-017,E7,Completed,6,30,Six-week pathway review completed.
+S3-018,E1,Completed,0,10,Synthetic demonstration record.
+S3-018,E2,Completed,0,8,Synthetic demonstration record.
+S3-018,E3,Completed,0,8,Synthetic demonstration record.
+S3-018,E4,Completed,0,8,Synthetic demonstration record.
+S3-018,E5,Completed,0,10,Synthetic demonstration record.
+S3-018,E6,Completed,2,15,Brief engagement check-in completed.
+S3-018,E6,Completed,4,15,Brief engagement check-in completed.
+S3-018,E7,Completed,6,30,Six-week pathway review completed.
+S3-019,E1,Completed,0,10,Synthetic demonstration record.
+S3-019,E2,Completed,0,8,Synthetic demonstration record.
+S3-019,E3,Completed,0,8,Synthetic demonstration record.
+S3-019,E4,Completed,0,8,Synthetic demonstration record.
+S3-019,E5,Completed,0,10,Synthetic demonstration record.
+S3-019,E6,Completed,2,15,Brief engagement check-in completed.
+S3-019,E6,Completed,4,15,Brief engagement check-in completed.
+S3-019,E7,Completed,6,30,Six-week pathway review completed.
+S3-020,E1,Completed,0,10,Synthetic demonstration record.
+S3-020,E2,Completed,0,8,Synthetic demonstration record.
+S3-020,E3,Completed,0,8,Synthetic demonstration record.
+S3-020,E4,Completed,0,8,Synthetic demonstration record.
+S3-020,E5,Completed,0,10,Synthetic demonstration record.
+S3-020,E6,Completed,2,15,Brief engagement check-in completed.
+S3-020,E6,Completed,4,15,Brief engagement check-in completed.
+S3-020,E7,Completed,6,30,Six-week pathway review completed.
+S3-021,E1,Completed,0,10,Synthetic demonstration record.
+S3-021,E2,Completed,0,8,Synthetic demonstration record.
+S3-021,E3,Completed,0,8,Synthetic demonstration record.
+S3-021,E4,Completed,0,8,Synthetic demonstration record.
+S3-021,E5,Completed,0,10,Synthetic demonstration record.
+S3-021,E6,Completed,2,15,Brief engagement check-in completed.
+S3-021,E6,Completed,4,15,Brief engagement check-in completed.
+S3-021,E7,Completed,6,30,Six-week pathway review completed.
+S3-022,E1,Offered/not completed,0,0,Family did not commence the TAYA pathway.
+S3-023,E1,Completed,0,10,Synthetic demonstration record.
+S3-023,E2,Completed,0,8,Synthetic demonstration record.
+S3-023,E3,Completed,0,8,Synthetic demonstration record.
+S3-023,E4,Completed,0,8,Synthetic demonstration record.
+S3-023,E5,Completed,0,10,Synthetic demonstration record.
+S3-023,E6,Completed,2,15,Brief engagement check-in completed.
+S3-023,E6,Completed,4,15,Brief engagement check-in completed.
+S3-023,E7,Completed,6,30,Six-week pathway review completed.
+S3-024,E1,Completed,0,10,Synthetic demonstration record.
+S3-024,E2,Completed,0,8,Synthetic demonstration record.
+S3-024,E3,Completed,0,8,Synthetic demonstration record.
+S3-024,E4,Completed,0,8,Synthetic demonstration record.
+S3-024,E5,Completed,0,10,Synthetic demonstration record.
+S3-024,E6,Completed,2,15,Brief engagement check-in completed.
+S3-024,E6,Completed,4,15,Brief engagement check-in completed.
+S3-024,E7,Completed,6,30,Six-week pathway review completed.
+S3-025,E1,Offered/not completed,0,0,Family did not commence the TAYA pathway.
+S3-026,E1,Completed,0,10,Synthetic demonstration record.
+S3-026,E2,Completed,0,8,Synthetic demonstration record.
+S3-026,E3,Completed,0,8,Synthetic demonstration record.
+S3-026,E4,Completed,0,8,Synthetic demonstration record.
+S3-026,E5,Completed,0,10,Synthetic demonstration record.
+S3-026,E6,Completed,2,15,Brief engagement check-in completed.
+S3-026,E6,Completed,4,15,Brief engagement check-in completed.
+S3-026,E7,Completed,6,30,Six-week pathway review completed.
+S3-027,E1,Offered/not completed,0,0,Family did not commence the TAYA pathway.
+S3-028,E1,Offered/not completed,0,0,Family did not commence the TAYA pathway.
+S3-029,E1,Completed,0,10,Synthetic demonstration record.
+S3-029,E2,Completed,0,8,Synthetic demonstration record.
+S3-029,E3,Completed,0,8,Synthetic demonstration record.
+S3-029,E4,Completed,0,8,Synthetic demonstration record.
+S3-029,E5,Completed,0,10,Synthetic demonstration record.
+S3-029,E6,Completed,2,15,Brief engagement check-in completed.
+S3-029,E6,Completed,4,15,Brief engagement check-in completed.
+S3-029,E7,Completed,6,30,Six-week pathway review completed.
+S3-030,E1,Completed,0,10,Synthetic demonstration record.
+S3-030,E2,Completed,0,8,Synthetic demonstration record.
+S3-030,E3,Completed,0,8,Synthetic demonstration record.
+S3-030,E4,Completed,0,8,Synthetic demonstration record.
+S3-030,E5,Completed,0,10,Synthetic demonstration record.
+S3-030,E6,Completed,2,15,Brief engagement check-in completed.
+S3-030,E6,Completed,4,15,Brief engagement check-in completed.
+S3-030,E7,Completed,6,30,Six-week pathway review completed.
+S3-031,E1,Completed,0,10,Synthetic demonstration record.
+S3-031,E2,Completed,0,8,Synthetic demonstration record.
+S3-031,E3,Completed,0,8,Synthetic demonstration record.
+S3-031,E4,Completed,0,8,Synthetic demonstration record.
+S3-031,E5,Completed,0,10,Synthetic demonstration record.
+S3-031,E6,Completed,2,15,Brief engagement check-in completed.
+S3-031,E6,Completed,4,15,Brief engagement check-in completed.
+S3-031,E7,Completed,6,30,Six-week pathway review completed.
+S3-032,E1,Completed,0,10,Synthetic demonstration record.
+S3-032,E2,Completed,0,8,Synthetic demonstration record.
+S3-032,E3,Completed,0,8,Synthetic demonstration record.
+S3-032,E4,Completed,0,8,Synthetic demonstration record.
+S3-032,E5,Completed,0,10,Synthetic demonstration record.
+S3-032,E6,Completed,2,15,Brief engagement check-in completed.
+S3-032,E7,Completed,6,30,Six-week pathway review completed.
+S3-033,E1,Completed,0,10,Synthetic demonstration record.
+S3-033,E2,Completed,0,8,Synthetic demonstration record.
+S3-033,E3,Completed,0,8,Synthetic demonstration record.
+S3-033,E4,Completed,0,8,Synthetic demonstration record.
+S3-033,E5,Completed,0,10,Synthetic demonstration record.
+S3-033,E6,Completed,2,15,Brief engagement check-in completed.
+S3-033,E6,Completed,4,15,Brief engagement check-in completed.
+S3-033,E7,Completed,6,30,Six-week pathway review completed.
+S3-034,E1,Completed,0,10,Synthetic demonstration record.
+S3-034,E2,Completed,0,8,Synthetic demonstration record.
+S3-034,E3,Completed,0,8,Synthetic demonstration record.
+S3-034,E4,Completed,0,8,Synthetic demonstration record.
+S3-034,E5,Completed,0,10,Synthetic demonstration record.
+S3-034,E6,Completed,2,15,Brief engagement check-in completed.
+S3-034,E7,Completed,6,30,Six-week pathway review completed.
+S3-035,E1,Offered/not completed,0,0,Family did not commence the TAYA pathway.
+S3-036,E1,Completed,0,10,Synthetic demonstration record.
+S3-036,E2,Completed,0,8,Synthetic demonstration record.
+S3-036,E3,Completed,0,8,Synthetic demonstration record.
+S3-036,E4,Completed,0,8,Synthetic demonstration record.
+S3-036,E5,Completed,0,10,Synthetic demonstration record.
+S3-036,E6,Completed,2,15,Brief engagement check-in completed.
+S3-036,E7,Completed,6,30,Six-week pathway review completed.
+S3-037,E1,Completed,0,10,Synthetic demonstration record.
+S3-037,E2,Completed,0,8,Synthetic demonstration record.
+S3-037,E3,Completed,0,8,Synthetic demonstration record.
+S3-037,E4,Completed,0,8,Synthetic demonstration record.
+S3-037,E5,Completed,0,10,Synthetic demonstration record.
+S3-037,E7,Completed,6,30,Six-week pathway review completed.
+S3-038,E1,Completed,0,10,Synthetic demonstration record.
+S3-038,E2,Completed,0,8,Synthetic demonstration record.
+S3-038,E3,Completed,0,8,Synthetic demonstration record.
+S3-038,E4,Completed,0,8,Synthetic demonstration record.
+S3-038,E5,Completed,0,10,Synthetic demonstration record.
+S3-038,E6,Completed,2,15,Brief engagement check-in completed.
+S3-038,E6,Completed,4,15,Brief engagement check-in completed.
+S3-038,E7,Completed,6,30,Six-week pathway review completed.
+S3-039,E1,Offered/not completed,0,0,Family did not commence the TAYA pathway.
+S3-040,E1,Completed,0,10,Synthetic demonstration record.
+S3-040,E2,Completed,0,8,Synthetic demonstration record.
+S3-040,E3,Completed,0,8,Synthetic demonstration record.
+S3-040,E4,Completed,0,8,Synthetic demonstration record.
+S3-040,E5,Completed,0,10,Synthetic demonstration record.
+S3-040,E6,Completed,2,15,Brief engagement check-in completed.
+S3-040,E6,Completed,4,15,Brief engagement check-in completed.
+S3-040,E7,Completed,6,30,Six-week pathway review completed.
+S3-041,E1,Completed,0,10,Synthetic demonstration record.
+S3-041,E2,Completed,0,8,Synthetic demonstration record.
+S3-041,E3,Completed,0,8,Synthetic demonstration record.
+S3-041,E4,Completed,0,8,Synthetic demonstration record.
+S3-041,E5,Completed,0,10,Synthetic demonstration record.
+S3-041,E6,Completed,2,15,Brief engagement check-in completed.
+S3-041,E6,Completed,4,15,Brief engagement check-in completed.
+S3-041,E7,Completed,6,30,Six-week pathway review completed.
+S3-042,E1,Offered/not completed,0,0,Family did not commence the TAYA pathway.
+S3-043,E1,Offered/not completed,0,0,Family did not commence the TAYA pathway.
+S3-044,E1,Completed,0,10,Synthetic demonstration record.
+S3-044,E2,Completed,0,8,Synthetic demonstration record.
+S3-044,E3,Completed,0,8,Synthetic demonstration record.
+S3-044,E4,Completed,0,8,Synthetic demonstration record.
+S3-044,E5,Completed,0,10,Synthetic demonstration record.
+S3-044,E6,Completed,2,15,Brief engagement check-in completed.
+S3-044,E7,Completed,6,30,Six-week pathway review completed.
+S3-045,E1,Offered/not completed,0,0,Family did not commence the TAYA pathway.
+S3-046,E1,Completed,0,10,Synthetic demonstration record.
+S3-046,E2,Completed,0,8,Synthetic demonstration record.
+S3-046,E3,Completed,0,8,Synthetic demonstration record.
+S3-046,E4,Completed,0,8,Synthetic demonstration record.
+S3-046,E5,Completed,0,10,Synthetic demonstration record.
+S3-046,E6,Completed,2,15,Brief engagement check-in completed.
+S3-046,E7,Completed,6,30,Six-week pathway review completed.
+S3-047,E1,Completed,0,10,Synthetic demonstration record.
+S3-047,E2,Completed,0,8,Synthetic demonstration record.
+S3-047,E3,Completed,0,8,Synthetic demonstration record.
+S3-047,E4,Completed,0,8,Synthetic demonstration record.
+S3-047,E5,Completed,0,10,Synthetic demonstration record.
+S3-047,E6,Completed,2,15,Brief engagement check-in completed.
+S3-047,E6,Completed,4,15,Brief engagement check-in completed.
+S3-047,E7,Completed,6,30,Six-week pathway review completed.
+S3-048,E1,Completed,0,10,Synthetic demonstration record.
+S3-048,E2,Completed,0,8,Synthetic demonstration record.
+S3-048,E3,Completed,0,8,Synthetic demonstration record.
+S3-048,E4,Completed,0,8,Synthetic demonstration record.
+S3-048,E5,Completed,0,10,Synthetic demonstration record.
+S3-048,E6,Completed,2,15,Brief engagement check-in completed.
+S3-048,E6,Completed,4,15,Brief engagement check-in completed.
+S3-048,E7,Completed,6,30,Six-week pathway review completed.
+S3-049,E1,Offered/not completed,0,0,Family did not commence the TAYA pathway.
+S3-050,E1,Completed,0,10,Synthetic demonstration record.
+S3-050,E2,Completed,0,8,Synthetic demonstration record.
+S3-050,E3,Completed,0,8,Synthetic demonstration record.
+S3-050,E4,Completed,0,8,Synthetic demonstration record.
+S3-050,E5,Completed,0,10,Synthetic demonstration record.
+S3-050,E6,Completed,2,15,Brief engagement check-in completed.
+S3-050,E6,Completed,4,15,Brief engagement check-in completed.
+S3-050,E7,Completed,6,30,Six-week pathway review completed.
+S3-051,E1,Completed,0,10,Synthetic demonstration record.
+S3-051,E2,Completed,0,8,Synthetic demonstration record.
+S3-051,E3,Completed,0,8,Synthetic demonstration record.
+S3-051,E4,Completed,0,8,Synthetic demonstration record.
+S3-051,E5,Completed,0,10,Synthetic demonstration record.
+S3-051,E6,Completed,2,15,Brief engagement check-in completed.
+S3-051,E6,Completed,4,15,Brief engagement check-in completed.
+S3-051,E7,Completed,6,30,Six-week pathway review completed.
+S3-052,E1,Offered/not completed,0,0,Family did not commence the TAYA pathway.
+S3-053,E1,Offered/not completed,0,0,Family did not commence the TAYA pathway.
+S3-054,E1,Completed,0,10,Synthetic demonstration record.
+S3-054,E2,Completed,0,8,Synthetic demonstration record.
+S3-054,E3,Completed,0,8,Synthetic demonstration record.
+S3-054,E4,Completed,0,8,Synthetic demonstration record.
+S3-054,E5,Completed,0,10,Synthetic demonstration record.
+S3-054,E6,Completed,2,15,Brief engagement check-in completed.
+S3-054,E6,Completed,4,15,Brief engagement check-in completed.
+S3-054,E7,Completed,6,30,Six-week pathway review completed.
+S3-055,E1,Completed,0,10,Synthetic demonstration record.
+S3-055,E2,Completed,0,8,Synthetic demonstration record.
+S3-055,E3,Completed,0,8,Synthetic demonstration record.
+S3-055,E4,Completed,0,8,Synthetic demonstration record.
+S3-055,E5,Completed,0,10,Synthetic demonstration record.
+S3-055,E6,Completed,2,15,Brief engagement check-in completed.
+S3-055,E7,Completed,6,30,Six-week pathway review completed.
+S3-056,E1,Offered/not completed,0,0,Family did not commence the TAYA pathway.
+S3-057,E1,Offered/not completed,0,0,Family did not commence the TAYA pathway.
+S3-058,E1,Completed,0,10,Synthetic demonstration record.
+S3-058,E2,Completed,0,8,Synthetic demonstration record.
+S3-058,E3,Completed,0,8,Synthetic demonstration record.
+S3-058,E4,Completed,0,8,Synthetic demonstration record.
+S3-058,E5,Completed,0,10,Synthetic demonstration record.
+S3-058,E6,Completed,2,15,Brief engagement check-in completed.
+S3-058,E7,Completed,6,30,Six-week pathway review completed.
+S3-059,E1,Offered/not completed,0,0,Family did not commence the TAYA pathway.
+S3-060,E1,Offered/not completed,0,0,Family did not commence the TAYA pathway.
+S3-061,E1,Completed,0,10,Synthetic demonstration record.
+S3-061,E2,Completed,0,8,Synthetic demonstration record.
+S3-061,E3,Completed,0,8,Synthetic demonstration record.
+S3-061,E4,Completed,0,8,Synthetic demonstration record.
+S3-061,E5,Completed,0,10,Synthetic demonstration record.
+S3-061,E6,Completed,2,15,Brief engagement check-in completed.
+S3-061,E6,Completed,4,15,Brief engagement check-in completed.
+S3-061,E7,Completed,6,30,Six-week pathway review completed.
+S3-062,E1,Offered/not completed,0,0,Family did not commence the TAYA pathway.
+S3-063,E1,Completed,0,10,Synthetic demonstration record.
+S3-063,E2,Completed,0,8,Synthetic demonstration record.
+S3-063,E3,Completed,0,8,Synthetic demonstration record.
+S3-063,E4,Completed,0,8,Synthetic demonstration record.
+S3-063,E5,Completed,0,10,Synthetic demonstration record.
+S3-063,E6,Completed,2,15,Brief engagement check-in completed.
+S3-063,E6,Completed,4,15,Brief engagement check-in completed.
+S3-063,E7,Completed,6,30,Six-week pathway review completed.
+S3-064,E1,Completed,0,10,Synthetic demonstration record.
+S3-064,E2,Completed,0,8,Synthetic demonstration record.
+S3-064,E3,Completed,0,8,Synthetic demonstration record.
+S3-064,E4,Completed,0,8,Synthetic demonstration record.
+S3-064,E5,Completed,0,10,Synthetic demonstration record.
+S3-064,E6,Completed,2,15,Brief engagement check-in completed.
+S3-064,E6,Completed,4,15,Brief engagement check-in completed.
+S3-064,E7,Completed,6,30,Six-week pathway review completed.
+S3-065,E1,Offered/not completed,0,0,Family did not commence the TAYA pathway.
+S3-066,E1,Completed,0,10,Synthetic demonstration record.
+S3-066,E2,Completed,0,8,Synthetic demonstration record.
+S3-066,E3,Completed,0,8,Synthetic demonstration record.
+S3-066,E4,Completed,0,8,Synthetic demonstration record.
+S3-066,E5,Completed,0,10,Synthetic demonstration record.
+S3-066,E6,Completed,2,15,Brief engagement check-in completed.
+S3-066,E6,Completed,4,15,Brief engagement check-in completed.
+S3-066,E7,Completed,6,30,Six-week pathway review completed.
+S3-067,E1,Completed,0,10,Synthetic demonstration record.
+S3-067,E2,Completed,0,8,Synthetic demonstration record.
+S3-067,E3,Completed,0,8,Synthetic demonstration record.
+S3-067,E4,Completed,0,8,Synthetic demonstration record.
+S3-067,E5,Completed,0,10,Synthetic demonstration record.
+S3-067,E6,Completed,2,15,Brief engagement check-in completed.
+S3-067,E6,Completed,4,15,Brief engagement check-in completed.
+S3-067,E7,Completed,6,30,Six-week pathway review completed.
+S3-068,E1,Completed,0,10,Synthetic demonstration record.
+S3-068,E2,Completed,0,8,Synthetic demonstration record.
+S3-068,E3,Completed,0,8,Synthetic demonstration record.
+S3-068,E4,Completed,0,8,Synthetic demonstration record.
+S3-068,E5,Completed,0,10,Synthetic demonstration record.
+S3-068,E6,Completed,2,15,Brief engagement check-in completed.
+S3-068,E6,Completed,4,15,Brief engagement check-in completed.
+S3-068,E7,Completed,6,30,Six-week pathway review completed.
+S3-069,E1,Completed,0,10,Synthetic demonstration record.
+S3-069,E2,Completed,0,8,Synthetic demonstration record.
+S3-069,E3,Completed,0,8,Synthetic demonstration record.
+S3-069,E4,Completed,0,8,Synthetic demonstration record.
+S3-069,E5,Completed,0,10,Synthetic demonstration record.
+S3-069,E6,Completed,2,15,Brief engagement check-in completed.
+S3-069,E6,Completed,4,15,Brief engagement check-in completed.
+S3-069,E7,Not completed,6,0,Six-week review not completed.
+S3-070,E1,Completed,0,10,Synthetic demonstration record.
+S3-070,E2,Completed,0,8,Synthetic demonstration record.
+S3-070,E3,Completed,0,8,Synthetic demonstration record.
+S3-070,E4,Completed,0,8,Synthetic demonstration record.
+S3-070,E5,Completed,0,10,Synthetic demonstration record.
+S3-070,E6,Completed,2,15,Brief engagement check-in completed.
+S3-070,E6,Completed,4,15,Brief engagement check-in completed.
+S3-070,E7,Not completed,6,0,Six-week review not completed.
+S3-071,E1,Completed,0,10,Synthetic demonstration record.
+S3-071,E2,Completed,0,8,Synthetic demonstration record.
+S3-071,E3,Completed,0,8,Synthetic demonstration record.
+S3-071,E4,Completed,0,8,Synthetic demonstration record.
+S3-071,E5,Completed,0,10,Synthetic demonstration record.
+S3-071,E6,Completed,2,15,Brief engagement check-in completed.
+S3-071,E6,Completed,4,15,Brief engagement check-in completed.
+S3-071,E7,Not completed,6,0,Six-week review not completed.
+S3-072,E1,Completed,0,10,Synthetic demonstration record.
+S3-072,E2,Completed,0,8,Synthetic demonstration record.
+S3-072,E3,Completed,0,8,Synthetic demonstration record.
+S3-072,E4,Completed,0,8,Synthetic demonstration record.
+S3-072,E5,Completed,0,10,Synthetic demonstration record.
+S3-072,E6,Completed,2,15,Brief engagement check-in completed.
+S3-072,E6,Completed,4,15,Brief engagement check-in completed.
+S3-072,E7,Not completed,6,0,Six-week review not completed.
+S3-073,E1,Offered/not completed,0,0,Family did not commence the TAYA pathway.
+S3-074,E1,Completed,0,10,Synthetic demonstration record.
+S3-074,E2,Completed,0,8,Synthetic demonstration record.
+S3-074,E3,Completed,0,8,Synthetic demonstration record.
+S3-074,E4,Completed,0,8,Synthetic demonstration record.
+S3-074,E5,Completed,0,10,Synthetic demonstration record.
+S3-074,E6,Completed,2,15,Brief engagement check-in completed.
+S3-074,E6,Completed,4,15,Brief engagement check-in completed.
+S3-074,E7,Not completed,6,0,Six-week review not completed.
+S3-075,E1,Completed,0,10,Synthetic demonstration record.
+S3-075,E2,Completed,0,8,Synthetic demonstration record.
+S3-075,E3,Completed,0,8,Synthetic demonstration record.
+S3-075,E4,Completed,0,8,Synthetic demonstration record.
+S3-075,E5,Completed,0,10,Synthetic demonstration record.
+S3-075,E6,Completed,2,15,Brief engagement check-in completed.
+S3-075,E6,Completed,4,15,Brief engagement check-in completed.
+S3-075,E7,Not completed,6,0,Six-week review not completed.
+S3-076,E1,Offered/not completed,0,0,Family did not commence the TAYA pathway.
+S3-077,E1,Completed,0,10,Synthetic demonstration record.
+S3-077,E2,Completed,0,8,Synthetic demonstration record.
+S3-077,E3,Completed,0,8,Synthetic demonstration record.
+S3-077,E4,Completed,0,8,Synthetic demonstration record.
+S3-077,E5,Completed,0,10,Synthetic demonstration record.
+S3-077,E6,Completed,2,15,Brief engagement check-in completed.
+S3-077,E6,Completed,4,15,Brief engagement check-in completed.
+S3-077,E7,Not completed,6,0,Six-week review not completed.
+S3-078,E1,Completed,0,10,Synthetic demonstration record.
+S3-078,E2,Completed,0,8,Synthetic demonstration record.
+S3-078,E3,Completed,0,8,Synthetic demonstration record.
+S3-078,E4,Completed,0,8,Synthetic demonstration record.
+S3-078,E5,Completed,0,10,Synthetic demonstration record.
+S3-078,E6,Completed,2,15,Brief engagement check-in completed.
+S3-078,E6,Completed,4,15,Brief engagement check-in completed.
+S3-078,E7,Not completed,6,0,Six-week review not completed.
+S3-079,E1,Completed,0,10,Synthetic demonstration record.
+S3-079,E2,Completed,0,8,Synthetic demonstration record.
+S3-079,E3,Completed,0,8,Synthetic demonstration record.
+S3-079,E4,Completed,0,8,Synthetic demonstration record.
+S3-079,E5,Completed,0,10,Synthetic demonstration record.
+S3-079,E6,Completed,2,15,Brief engagement check-in completed.
+S3-079,E6,Completed,4,15,Brief engagement check-in completed.
+S3-079,E7,Not completed,6,0,Six-week review not completed.
+S3-080,E1,Completed,0,10,Synthetic demonstration record.
+S3-080,E2,Completed,0,8,Synthetic demonstration record.
+S3-080,E3,Completed,0,8,Synthetic demonstration record.
+S3-080,E4,Completed,0,8,Synthetic demonstration record.
+S3-080,E5,Completed,0,10,Synthetic demonstration record.
+S3-080,E6,Completed,2,15,Brief engagement check-in completed.
+S3-080,E6,Completed,4,15,Brief engagement check-in completed.
+S3-080,E7,Not completed,6,0,Six-week review not completed.

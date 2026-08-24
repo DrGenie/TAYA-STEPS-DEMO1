@@ -1,0 +1,143 @@
+{
+  "seed": 20260824,
+  "notice": "All data and model coefficients in this repository are synthetic and illustrative. No synthetic coefficient is presented as an observed TAYA result.",
+  "candidate_attributes": {
+    "wait": [
+      "3 days",
+      "1 week",
+      "2 weeks",
+      "4 weeks"
+    ],
+    "mode": [
+      "Telephone",
+      "Secure video",
+      "Face-to-face",
+      "Choice of video or face-to-face"
+    ],
+    "provider": [
+      "Trained youth/mental-health support worker",
+      "Allied mental-health practitioner",
+      "Provisional psychologist under supervision",
+      "Registered psychologist/mental-health clinician"
+    ],
+    "parent": [
+      "Youth and provider agree what is shared within safety/legal duties",
+      "Parent joins first contact + agreed summary",
+      "Parent joins first contact + 6-week review",
+      "Parent joins scheduled pathway contacts"
+    ],
+    "contacts": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "cost": [
+      0,
+      25,
+      75,
+      150
+    ]
+  },
+  "youth_coefficients": {
+    "intercept_accept": -0.2,
+    "wait": {
+      "3 days": 0.55,
+      "1 week": 0.4,
+      "2 weeks": 0.15,
+      "4 weeks": 0.0
+    },
+    "mode": {
+      "Telephone": -0.12,
+      "Secure video": 0.08,
+      "Face-to-face": 0.3,
+      "Choice of video or face-to-face": 0.38
+    },
+    "provider": {
+      "Trained youth/mental-health support worker": 0.0,
+      "Allied mental-health practitioner": 0.12,
+      "Provisional psychologist under supervision": 0.22,
+      "Registered psychologist/mental-health clinician": 0.34
+    },
+    "parent": {
+      "Youth and provider agree what is shared within safety/legal duties": 0.35,
+      "Parent joins first contact + agreed summary": 0.18,
+      "Parent joins first contact + 6-week review": 0.02,
+      "Parent joins scheduled pathway contacts": -0.24
+    },
+    "contacts": {
+      "0": 0.0,
+      "1": 0.12,
+      "2": 0.24,
+      "4": 0.18
+    },
+    "cost_per_25": -0.11
+  },
+  "parent_coefficients": {
+    "intercept_accept": 0.0,
+    "wait": {
+      "3 days": 0.48,
+      "1 week": 0.36,
+      "2 weeks": 0.14,
+      "4 weeks": 0.0
+    },
+    "mode": {
+      "Telephone": -0.06,
+      "Secure video": 0.05,
+      "Face-to-face": 0.24,
+      "Choice of video or face-to-face": 0.28
+    },
+    "provider": {
+      "Trained youth/mental-health support worker": 0.0,
+      "Allied mental-health practitioner": 0.16,
+      "Provisional psychologist under supervision": 0.26,
+      "Registered psychologist/mental-health clinician": 0.4
+    },
+    "parent": {
+      "Youth and provider agree what is shared within safety/legal duties": -0.05,
+      "Parent joins first contact + agreed summary": 0.2,
+      "Parent joins first contact + 6-week review": 0.34,
+      "Parent joins scheduled pathway contacts": 0.3
+    },
+    "contacts": {
+      "0": 0.0,
+      "1": 0.14,
+      "2": 0.25,
+      "4": 0.2
+    },
+    "cost_per_25": -0.09
+  },
+  "study3_selected_demo_configuration": {
+    "wait": "1 week",
+    "mode": "Face-to-face",
+    "provider": "Provisional psychologist under supervision",
+    "parent": "Parent joins first contact + agreed summary",
+    "contacts": 2,
+    "cost": 0
+  },
+  "study3_planning_funnel": {
+    "enquiries": 240,
+    "preliminary_screens": 200,
+    "eligibility_safety_assessments": 100,
+    "enrolled_eligible_dyads": 80
+  },
+  "study3_progression_thresholds": {
+    "enrolled_by_month20": 72,
+    "commencement_pct": 60,
+    "six_week_review_pct_of_starters": 70,
+    "pathway_fidelity_pct": 80,
+    "youth_acceptability_pct": 70,
+    "parent_acceptability_pct": 70,
+    "serious_unresolved_safety_events": 0
+  },
+  "study3_time_assumptions_minutes": {
+    "eligibility_safety_assessment": 45,
+    "first_orientation_contact": 30,
+    "brief_engagement_contact": 15,
+    "six_week_review": 30,
+    "documentation_supervision_markup_pct": 25,
+    "contingency_markup_pct": 15
+  },
+  "study3_demo_available_taya_hours": 500,
+  "study3_fte_note": "The proposal specifies a 0.30 FTE Year-2 research-practitioner allocation and an estimated maximum TAYA-specific requirement of about 338 hours for the highest-contact feasible package. The 500-hour figure used by this demo is an explicit conservative synthetic planning input, not a confirmed Clinic commitment."
+}

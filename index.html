@@ -1,0 +1,371 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Interactive synthetic demonstration of the TAYA MRFF Stream 1 proposal: Study 1, Study 2 DCE, TAYA-STEPS and Study 3 at the University of Newcastle Psychology Clinic." />
+  <title>TAYA | End-to-end grant demonstration</title>
+  <link rel="stylesheet" href="styles.css?v=20260824b" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-mark">TAYA</div>
+      <div>
+        <div class="brand-title">Transition and Youth Anxiety</div>
+        <div class="brand-subtitle">Preference-informed early anxiety support for Australians aged 12–15</div>
+      </div>
+    </div>
+    <div class="status-row">
+      <span class="pill warning">Synthetic demonstration only</span>
+      <button class="btn ghost" id="resetDemoBtn" type="button">Reset demo</button>
+    </div>
+  </header>
+
+  <nav class="tabs" aria-label="Project sections">
+    <button class="tab active" data-tab="overview">Overview</button>
+    <button class="tab" data-tab="landscape">Current pathways</button>
+    <button class="tab" data-tab="study1">Study 1</button>
+    <button class="tab" data-tab="study2">Study 2 DCE</button>
+    <button class="tab" data-tab="steps">TAYA-STEPS</button>
+    <button class="tab" data-tab="study3">Study 3</button>
+    <button class="tab" data-tab="journey">Participant journey</button>
+    <button class="tab" data-tab="decision">Go / Modify / Stop</button>
+    <button class="tab" data-tab="sources">Sources & provenance</button>
+  </nav>
+
+  <div id="loadError" class="load-error hidden" role="alert" aria-live="polite"></div>
+
+  <main id="main">
+    <section id="overview" class="panel active">
+      <div class="hero">
+        <div>
+          <p class="eyebrow">MRFF Million Minds Mental Health Research Mission 2026 · Stream 1 · Topic B</p>
+          <h1>What TAYA is testing</h1>
+          <p class="lede">TAYA does not test whether one anxiety treatment is better than another. It tests whether the <strong>access-and-engagement pathway around evidence-based anxiety care</strong> can be designed so that adolescents are willing to use it, parents/carers support it, and services can deliver it within real workforce and budget constraints.</p>
+          <div class="callout"><strong>Research question:</strong> Which modifiable service features influence youth willingness to use early anxiety care and parent/carer willingness to support it, what workforce and cost do those choices imply, and can one preferred, resource-feasible pathway be delivered safely and as intended in a real Clinic?</div>
+        </div>
+        <div class="hero-card">
+          <div class="metric"><span>Study 1 pilot</span><strong>100 matched dyads</strong></div>
+          <div class="metric"><span>Study 2 national DCE</span><strong>Up to 1,500 dyads</strong></div>
+          <div class="metric"><span>Study 3 feasibility</span><strong>80 eligible dyads</strong></div>
+          <div class="metric"><span>Incubator endpoint</span><strong>Go · Modify · Stop</strong></div>
+        </div>
+      </div>
+
+      <h2>Why the studies are linked</h2>
+      <div class="pathway-grid">
+        <button class="path-card" data-jump="study1"><span class="step">1</span><h3>Develop the choice problem</h3><p>Interviews, cognitive testing and a 100-dyad pilot determine which service features are important, understandable, modifiable and realistic.</p></button>
+        <button class="path-card" data-jump="study2"><span class="step">2</span><h3>Estimate the trade-offs</h3><p>Up to 1,500 matched adolescent-parent/carer dyads complete the same DCE independently. Youth and parent preferences are not averaged together.</p></button>
+        <button class="path-card" data-jump="steps"><span class="step">3</span><h3>Translate preferences into capacity</h3><p>TAYA-STEPS converts synthetic DCE estimates into predicted acceptance/endorsement, professional time, indicative staffing and direct cost.</p></button>
+        <button class="path-card" data-jump="study3"><span class="step">4</span><h3>Test one feasible pathway prospectively</h3><p>One prespecified Clinic-feasible configuration is offered to 80 eligible dyads. Study 3 measures feasibility, not clinical effectiveness.</p></button>
+      </div>
+
+      <div class="two-col">
+        <div class="card">
+          <h3>What remains fixed</h3>
+          <ul class="clean-list">
+            <li>Evidence-based anxiety care is provided according to clinical need.</li>
+            <li>Clinical treatment is not randomised or compared by TAYA.</li>
+            <li>Urgent or higher-intensity presentations follow normal Clinic referral/escalation processes.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>What TAYA varies or measures</h3>
+          <ul class="clean-list">
+            <li>Time to first TAYA support contact.</li>
+            <li>First-contact mode and provider category.</li>
+            <li>Parent/carer involvement and information sharing.</li>
+            <li>Number of brief engagement contacts and family pathway cost.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="disclaimer">Every number shown in this website is either a <strong>published/official figure with a clickable source</strong> or a clearly labelled <strong>synthetic demonstration value</strong>. The simulated datasets are not TAYA findings and must not be interpreted as expected clinical effects.</div>
+    </section>
+
+    <section id="landscape" class="panel">
+      <div class="section-head">
+        <div><p class="eyebrow">What already exists in Australia</p><h1>Many routes exist. The design problem is how families move through them.</h1></div>
+        <a class="btn" href="#sources" data-jump="sources">Open evidence sources</a>
+      </div>
+      <p class="lede narrow">The rationale for TAYA is not “Australia has no services”. It is that adolescents and families navigate routes with different entry criteria, age boundaries, costs, waiting periods, professional intensity and delivery modes. TAYA tests which access-and-engagement configuration is acceptable enough to use and feasible enough to deliver.</p>
+      <div class="table-wrap">
+        <table class="evidence-table">
+          <thead><tr><th>Current route</th><th>What it provides</th><th>Strength</th><th>Limitation for early anxiety support</th><th>Source</th></tr></thead>
+          <tbody id="serviceLandscapeBody"></tbody>
+        </table>
+      </div>
+      <div class="evidence-strip">
+        <div class="evidence-stat"><strong>99.6 days</strong><span>mean reported wait across treatment providers among 375 Australian adolescents aged 13–17 waiting for anxiety/depression treatment</span><a href="https://bmjopen.bmj.com/content/15/3/e087342" target="_blank" rel="noopener">Subotic-Kerry et al. 2025 ↗</a></div>
+        <div class="evidence-stat"><strong>85.2%</strong><span>considered their wait too long in the same study</span><a href="https://bmjopen.bmj.com/content/15/3/e087342" target="_blank" rel="noopener">BMJ Open ↗</a></div>
+        <div class="evidence-stat"><strong>~70%</strong><span>of 206 Australian child/youth mental-health practitioners were dissatisfied with the system’s ability to meet needs</span><a href="https://doi.org/10.1080/00049530.2025.2509649" target="_blank" rel="noopener">Kan et al. 2025 ↗</a></div>
+        <div class="evidence-stat"><strong>57%</strong><span>of practitioners reported difficulty navigating services to find referral options</span><a href="https://doi.org/10.1080/00049530.2025.2509649" target="_blank" rel="noopener">Kan et al. 2025 ↗</a></div>
+      </div>
+    </section>
+
+    <section id="study1" class="panel">
+      <div class="section-head">
+        <div><p class="eyebrow">Study 1 · Development</p><h1>Make the DCE understandable before fielding it nationally</h1></div>
+        <a class="btn secondary" href="data/study1_pilot_choices.csv" download>Download pilot choices CSV</a>
+      </div>
+      <div class="three-col">
+        <div class="card"><h3>Service-feature interviews</h3><p><strong>20 adolescents</strong>, <strong>15 parents/carers</strong>, <strong>10 practitioners</strong>.</p><p>Identify barriers to starting care, preferred first contact, acceptable professional involvement, parent participation, privacy and information sharing.</p></div>
+        <div class="card"><h3>Cognitive testing</h3><p><strong>15 adolescents</strong> and <strong>10 parents/carers</strong>.</p><p>Test wording, burden, interpretation of attributes, and the distinction between “which do you prefer?” and “would you actually use/support it?”.</p></div>
+        <div class="card"><h3>Pilot</h3><p><strong>100 matched dyads</strong>.</p><p>Assess task quality and use pilot preference estimates to inform a Bayesian D-efficient national design.</p></div>
+      </div>
+
+      <div class="card">
+        <h3>How the development interviews feed the DCE</h3>
+        <div id="developmentThemeBox"></div>
+      </div>
+
+      <h2>Candidate attributes entering Study 1</h2>
+      <div id="attributeGrid" class="attribute-grid"></div>
+      <p class="fineprint">These are candidate attributes from the current proposal. Study 1 can remove, combine or replace an attribute if interviews or cognitive testing show it is not decision-relevant, understandable, independent, clinically plausible or suitable for 12–15-year-olds.</p>
+
+      <div class="two-col align-start">
+        <div class="card">
+          <h3>Try the two-stage task</h3>
+          <div class="segmented" role="group" aria-label="Perspective">
+            <button class="seg active" data-perspective="youth">Adolescent</button>
+            <button class="seg" data-perspective="parent">Parent/carer</button>
+          </div>
+          <div class="choice-grid" id="study1ChoiceGrid"></div>
+          <div class="choice-actions">
+            <button class="btn choice-btn" data-choice="A">Prefer A</button>
+            <button class="btn choice-btn" data-choice="B">Prefer B</button>
+          </div>
+          <div id="stage2Box" class="stage2 hidden"></div>
+          <button class="btn secondary" id="newTaskBtn" type="button">Generate another task</button>
+        </div>
+        <div class="card">
+          <h3>Synthetic pilot quality dashboard</h3>
+          <div id="pilotMetrics" class="metrics-grid"></div>
+          <canvas id="pilotChart" width="640" height="260" aria-label="Synthetic pilot cognitive testing issues"></canvas>
+          <p class="fineprint">Synthetic demonstration generated with a fixed seed. It shows how pilot evidence would be used to simplify wording or restrict implausible combinations; it is not a result from participants.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="study2" class="panel">
+      <div class="section-head">
+        <div><p class="eyebrow">Study 2 · National matched DCE</p><h1>Separate youth and parent models, linked at the dyad level</h1></div>
+        <div class="button-row"><a class="btn secondary" href="data/study2_dyads.csv" download>Download 1,500 synthetic dyads</a><a class="btn secondary" href="data/study2_choices.csv" download>Download synthetic DCE choices</a></div>
+      </div>
+      <div class="two-col">
+        <div class="card">
+          <h3>Design</h3>
+          <ul class="clean-list">
+            <li>Up to <strong>1,500 adolescents aged 12–15</strong> and their <strong>1,500 matched parents/carers</strong>.</li>
+            <li>Parent/carer gateway; separate age-appropriate adolescent assent/consent.</li>
+            <li>Pseudonymous dyad linkage; neither respondent sees the other’s answers.</li>
+            <li>Same underlying profiles, perspective-specific wording.</li>
+            <li>Stage 1 A/B preference, then Stage 2 willingness to use/support.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Primary outputs</h3>
+          <ul class="clean-list">
+            <li>Separate panel mixed-logit preference models.</li>
+            <li>Youth acceptance and parent endorsement predictions.</li>
+            <li>Scale-adjusted youth-parent comparison before coefficient interpretation.</li>
+            <li>Within-dyad concordance/disagreement.</li>
+            <li>Prespecified holdout prediction and sensitivity analyses.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="two-col align-start">
+        <div class="card">
+          <h3>Synthetic national sample</h3>
+          <div id="nationalMetrics" class="metrics-grid"></div>
+          <canvas id="stateChart" width="640" height="300" aria-label="Synthetic Study 2 state distribution"></canvas>
+        </div>
+        <div class="card">
+          <h3>Illustrative model output</h3>
+          <p class="fineprint strong">The directions are literature-informed; coefficient magnitudes are synthetic and are not estimates from TAYA or from the cited papers.</p>
+          <canvas id="importanceChart" width="640" height="300" aria-label="Synthetic relative importance by respondent"></canvas>
+          <div id="concordanceBox" class="callout compact"></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="section-head compact-head"><div><h3>Run one matched dyad through the same task</h3><p>Respond as the adolescent first, then switch to the parent/carer perspective. The profiles do not change.</p></div><button id="matchedNewTaskBtn" class="btn secondary">New matched task</button></div>
+        <div id="matchedTask" class="matched-task"></div>
+      </div>
+    </section>
+
+    <section id="steps" class="panel">
+      <div class="section-head">
+        <div><p class="eyebrow">TAYA-STEPS · Support Translation, Economic Planning and Scenarios</p><h1>Make the preference–workforce trade-off visible</h1></div>
+        <button id="addScenarioBtn" class="btn">Save scenario for comparison</button>
+      </div>
+      <div class="steps-layout">
+        <div class="card form-card">
+          <h3>Configure a pathway</h3>
+          <label>Eligible population <input id="popSize" type="number" min="1" max="100000" step="100" value="1000" /></label>
+          <label>Time to first TAYA support contact <select id="cfgWait"></select></label>
+          <label>How first contact occurs <select id="cfgMode"></select></label>
+          <label>Who provides access/engagement support <select id="cfgProvider"></select></label>
+          <label>Parent/carer involvement <select id="cfgParent"></select></label>
+          <label>Additional brief engagement contacts <select id="cfgContacts"></select></label>
+          <label>Family out-of-pocket pathway cost (AUD) <select id="cfgCost"></select></label>
+          <hr />
+          <h4>Resource assumptions</h4>
+          <label>First/orientation contact minutes <input id="firstMinutes" type="number" min="5" max="120" value="30" /></label>
+          <label>Brief contact minutes <input id="briefMinutes" type="number" min="5" max="60" value="15" /></label>
+          <label>6-week pathway review minutes <input id="reviewMinutes" type="number" min="10" max="90" value="30" /></label>
+          <label>Provider direct cost per hour (AUD) <input id="hourlyCost" type="number" min="20" max="500" value="95" /></label>
+          <label>Documentation/supervision loading <input id="markup" type="number" min="0" max="100" value="25" />%</label>
+          <label>Planning assumption for starters <select id="starterRule"><option value="conservative">Conservative: lower of youth acceptance / parent endorsement</option><option value="independence">Independence: youth × parent</option><option value="average">Planning midpoint: average of youth / parent</option></select></label>
+        </div>
+        <div>
+          <div id="stepsOutputs" class="output-grid"></div>
+          <div class="card">
+            <h3>Capacity interpretation</h3>
+            <div id="capacityBar" class="capacity-wrap"></div>
+            <p class="fineprint">For the Study 3 demonstration, the proposal’s maximum TAYA-specific workload is approximately 338 hours for the highest-contact feasible package. The demo uses a conservative synthetic planning ceiling of 500 available TAYA hours for a 0.30 FTE Year-2 research-practitioner allocation; the final site capacity must be confirmed before activation.</p>
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <h3>Saved scenario comparison</h3>
+        <div id="scenarioTableWrap" class="table-wrap"><p class="muted">Save up to four configurations to compare them side-by-side.</p></div>
+      </div>
+    </section>
+
+    <section id="study3" class="panel">
+      <div class="section-head">
+        <div><p class="eyebrow">Study 3 · Prospective feasibility</p><h1>Use the University of Newcastle Psychology Clinic as a real service setting</h1></div>
+        <a class="btn" href="https://www.newcastle.edu.au/engage/school-and-community-programs/clinics/psychology-clinic" target="_blank" rel="noopener">Open Clinic website ↗</a>
+      </div>
+
+      <div class="clinic-banner">
+        <div><strong>Current Clinic infrastructure</strong><p>Community service + postgraduate training facility; services for adults, families, children and adolescents; self-referrals and professional referrals; postgraduate psychologists hold provisional or full AHPRA registration and work under experienced clinical psychologist supervision.</p></div>
+        <div><strong>Current operational facts</strong><p>Callaghan campus, IDC ground floor; open 9am–5pm Monday, Tuesday, Thursday and Friday. Current individual therapy fee is $25 regular / $15 low income and is not claimable through Medicare/private health funds.</p></div>
+        <div><strong>Relevant service boundaries</strong><p>The Clinic cannot manage presentations likely to need more intensive support, including significant risk of harm to self/others or active psychosis; it endeavours to identify appropriate alternative services when unable to accept a referral.</p></div>
+      </div>
+      <p class="fineprint">Clinic facts above are from the current University of Newcastle Psychology Clinic website. The proposed TAYA feasibility study adds a grant-funded access-and-engagement pathway; it does not change the Clinic’s routine clinical governance. The proposal specifies $0 family charge for the TAYA-specific research pathway.</p>
+
+      <div class="two-col align-start">
+        <div class="card">
+          <h3>Study 3 funnel</h3>
+          <div id="funnel" class="funnel"></div>
+          <p class="fineprint">Planning funnel in the proposal: ~240 enquiries → 200 preliminary screens → 100 eligibility/safety assessments → 80 eligible evaluation-enrolled dyads.</p>
+        </div>
+        <div class="card">
+          <h3>One fixed configuration for the synthetic demonstration</h3>
+          <div id="selectedConfig"></div>
+          <button class="btn secondary" id="study3ToStepsBtn" type="button">Open this 80-dyad configuration in TAYA-STEPS</button>
+        </div>
+      </div>
+
+      <h2>What the TAYA-specific pathway actually does</h2>
+      <div class="timeline" id="study3Timeline"></div>
+
+      <div class="callout"><strong>Important separation:</strong> TAYA-specific activities are access, orientation, engagement support, parent/information-sharing arrangements, pathway review and referral/navigation. Routine evidence-based anxiety care is selected under normal Clinic practice, recorded descriptively, and is <strong>not randomised or compared</strong> by TAYA.</div>
+
+      <div class="two-col align-start">
+        <div class="card">
+          <h3>TAYA-specific engagement exercises</h3>
+          <div id="exerciseCatalog"></div>
+        </div>
+        <div class="card">
+          <h3>Routine clinical care: shown but not manipulated</h3>
+          <p>To make the workflow concrete, the demo shows where evidence-based clinical care would occur. The research does not prescribe one treatment product. Common CBT-compatible components may include psychoeducation, identifying avoidance patterns, graded exposure/practice, cognitive coping skills and relapse/maintenance planning.</p>
+          <p class="fineprint">These examples are included only to show how TAYA sits around clinical care. They are not the TAYA intervention, are not a treatment recommendation, and the exact clinical protocol remains under Clinic governance. <a href="https://doi.org/10.1002/14651858.CD013162.pub2" target="_blank" rel="noopener">James et al. 2020 Cochrane review ↗</a></p>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="section-head compact-head"><div><h3>Synthetic 80-dyad feasibility cohort</h3><p>Browse every synthetic participant, including non-commencement and discontinuation.</p></div><a class="btn secondary" href="data/study3_participants.csv" download>Download synthetic cohort CSV</a></div>
+        <div class="participant-browser">
+          <div class="participant-list" id="participantList"></div>
+          <div class="participant-detail" id="participantDetail"></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Synthetic qualitative feasibility evaluation</h3>
+        <p>Illustrates how interviews across commencement, non-commencement and discontinuation would be integrated with the quantitative feasibility results.</p>
+        <div id="qualitativeSummary"></div>
+      </div>
+    </section>
+
+    <section id="journey" class="panel">
+      <div class="section-head">
+        <div><p class="eyebrow">Interactive workflow</p><h1>Run a new synthetic participant from referral to follow-up</h1></div>
+        <button id="clearJourneyBtn" class="btn secondary">Clear local journey</button>
+      </div>
+      <div class="callout">This is a browser-only demonstration. It does not collect or transmit personal information. Entries are stored only in your browser’s local storage and should contain <strong>synthetic/demo information only</strong>.</div>
+      <div class="journey-layout">
+        <ol id="journeySteps" class="journey-steps"></ol>
+        <div id="journeyWorkspace" class="card"></div>
+      </div>
+    </section>
+
+    <section id="decision" class="panel">
+      <div class="section-head">
+        <div><p class="eyebrow">Incubator endpoint</p><h1>Would the synthetic Study 3 dataset support Go, Modify or Stop?</h1></div>
+        <button id="stressBtn" class="btn secondary">Run stress-test scenario</button>
+      </div>
+      <div id="decisionSummary" class="decision-summary"></div>
+      <div id="criteriaGrid" class="criteria-grid"></div>
+      <div class="card">
+        <h3>Why this decision is scientifically useful</h3>
+        <p>The feasibility study does not need to show that anxiety symptoms improve because there is no effectiveness comparator. It needs to show whether the preference-informed access-and-engagement pathway can be recruited to, accepted, commenced, delivered with fidelity, reviewed, and resourced within the Clinic. A later trial is justified only if those conditions are met.</p>
+      </div>
+    </section>
+
+    <section id="sources" class="panel">
+      <div class="section-head"><div><p class="eyebrow">Transparency</p><h1>Sources, simulation rules and download files</h1></div><a class="btn secondary" href="METHODS_AND_PROVENANCE.md" target="_blank">Methods & provenance</a></div>
+      <div class="two-col align-start">
+        <div class="card">
+          <h3>What comes from the TAYA proposal</h3>
+          <ul class="clean-list">
+            <li>Three-study sequence, sample sizes and matched-dyad design.</li>
+            <li>Six candidate DCE attributes and their levels.</li>
+            <li>TAYA-STEPS outputs.</li>
+            <li>Study 3 setting, 80-dyad planning target, recruitment funnel and outcomes.</li>
+            <li>Go / Modify / Stop progression thresholds.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>What is synthetic</h3>
+          <ul class="clean-list">
+            <li>Every DCE coefficient, acceptance probability and relative-importance estimate.</li>
+            <li>Every participant-level record in the pilot, national DCE and Study 3 datasets.</li>
+            <li>Study 3 commencement, engagement, acceptability, fidelity and follow-up rates.</li>
+            <li>Unit cost and available-hour assumptions used in the interactive TAYA-STEPS demonstration.</li>
+          </ul>
+        </div>
+      </div>
+      <div id="sourceCards" class="source-grid"></div>
+      <div class="card">
+        <h3>Repository data files</h3>
+        <div class="download-grid">
+          <a href="data/study1_cognitive_testing.csv" download>Cognitive-testing synthetic data</a>
+          <a href="data/study1_pilot_dyads.csv" download>Study 1 pilot dyads</a>
+          <a href="data/study1_pilot_choices.csv" download>Study 1 pilot choices</a>
+          <a href="data/study2_dyads.csv" download>Study 2 national dyads</a>
+          <a href="data/study2_choices.csv" download>Study 2 DCE choices</a>
+          <a href="data/study3_participants.csv" download>Study 3 participants</a>
+          <a href="data/study3_event_log.csv" download>Study 3 event log</a>
+          <a href="data/study3_exercise_log.csv" download>Study 3 engagement-exercise log</a>
+          <a href="data/simulation_parameters.json" download>Simulation parameters</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <strong>TAYA interactive grant demonstration</strong>
+    <span>Static GitHub Pages site · synthetic data only · not clinical advice or a clinical decision-support system</span>
+  </footer>
+
+  <script src="simulation.js?v=20260824b"></script>
+  <script src="app.js?v=20260824b"></script>
+</body>
+</html>

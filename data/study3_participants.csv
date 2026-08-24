@@ -1,0 +1,81 @@
+dyad_id,age,sex,referral_source,gad7_baseline_synthetic,gad7_6week_synthetic,gad7_12week_synthetic,youth_predicted_acceptance,parent_predicted_endorsement,youth_accepts,parent_endorses,commenced,brief_contacts_planned,brief_contacts_completed,six_week_review,twelve_week_followup,youth_acceptability_1to5,parent_acceptability_1to5,provider_AIM_1to5,provider_IAM_1to5,provider_FIM_1to5,fidelity,minor_safety_event,serious_unresolved_safety_event,routine_clinic_care,taya_direct_minutes,taya_direct_cost_synthetic
+S3-001,15,Female,Clinic self-referral,13,,,0.763,0.765,False,True,False,2,0,False,False,,,,,,,False,False,Not initiated,45,71.25
+S3-002,14,Male,Education professional referral,16,,,0.751,0.793,False,True,False,2,0,False,False,,,,,,,False,False,Not initiated,45,71.25
+S3-003,15,Male,Health professional referral,12,8,16,0.767,0.78,True,True,True,2,1,True,True,5,3,3,4,4,0.88,False,False,Initiated Clinic anxiety care,120,190.0
+S3-004,14,Female,University-managed public invitation,10,12,8,0.769,0.745,True,True,True,2,2,True,True,1,4,5,5,5,0.9,False,False,Initiated Clinic anxiety care,135,213.75
+S3-005,15,Male,University-managed public invitation,10,9,10,0.773,0.778,True,True,True,2,2,True,True,3,3,5,1,4,0.93,False,False,Referred to other appropriate care,135,213.75
+S3-006,15,Female,Clinic self-referral,6,,,0.741,0.77,True,True,False,2,0,False,False,,,,,,,False,False,Not initiated,45,71.25
+S3-007,14,Male,University-managed public invitation,6,,,0.756,0.738,False,True,False,2,0,False,False,,,,,,,False,False,Not initiated,45,71.25
+S3-008,15,Female,Clinic self-referral,8,8,3,0.749,0.84,True,True,True,2,2,True,True,4,4,2,2,5,1.0,False,False,Initiated Clinic anxiety care,135,213.75
+S3-009,13,Male,Health professional referral,14,,,0.755,0.753,True,False,False,2,0,False,False,,,,,,,False,False,Not initiated,45,71.25
+S3-010,14,Female,Health professional referral,12,,,0.736,0.777,False,True,False,2,0,False,False,,,,,,,False,False,Not initiated,45,71.25
+S3-011,14,Female,University-managed public invitation,8,9,3,0.767,0.824,True,False,True,2,2,True,True,2,4,2,5,5,0.96,True,False,Initiated Clinic anxiety care,135,213.75
+S3-012,15,Female,Clinic self-referral,7,,,0.772,0.772,True,True,False,2,0,False,False,,,,,,,False,False,Not initiated,45,71.25
+S3-013,14,Female,University-managed public invitation,10,10,,0.763,0.781,True,True,True,2,2,True,False,4,4,5,5,3,0.82,False,False,Initiated Clinic anxiety care,135,213.75
+S3-014,14,Male,University-managed public invitation,12,11,11,0.738,0.809,True,True,True,2,2,True,True,5,4,4,3,4,0.89,False,False,No routine treatment started within 12 weeks,135,213.75
+S3-015,15,Female,Health professional referral,8,7,7,0.694,0.777,True,True,True,2,1,True,True,3,4,4,4,5,0.91,False,False,Initiated Clinic anxiety care,120,190.0
+S3-016,12,Male,Health professional referral,9,9,,0.811,0.769,True,True,True,2,2,True,False,5,4,4,4,5,0.83,True,False,Initiated Clinic anxiety care,135,213.75
+S3-017,12,Female,Health professional referral,10,8,,0.726,0.783,True,True,True,2,2,True,False,4,4,4,4,4,0.91,True,False,Initiated Clinic anxiety care,135,213.75
+S3-018,13,Female,Clinic self-referral,9,11,9,0.712,0.789,True,True,True,2,2,True,True,2,2,4,5,1,0.96,False,False,Initiated Clinic anxiety care,135,213.75
+S3-019,13,Female,Clinic self-referral,6,7,,0.781,0.767,True,True,True,2,2,True,False,3,3,5,3,4,0.93,False,False,Referred to other appropriate care,135,213.75
+S3-020,13,Female,University-managed public invitation,8,5,,0.724,0.794,True,True,True,2,2,True,False,1,5,4,3,4,1.0,False,False,Initiated Clinic anxiety care,135,213.75
+S3-021,14,Female,Health professional referral,14,14,12,0.763,0.834,True,True,True,2,2,True,True,4,5,3,4,4,0.76,False,False,Initiated Clinic anxiety care,135,213.75
+S3-022,15,Male,Education professional referral,13,,,0.757,0.817,False,True,False,2,0,False,False,,,,,,,False,False,Not initiated,45,71.25
+S3-023,12,Female,Education professional referral,9,9,7,0.732,0.777,True,True,True,2,2,True,True,2,3,3,3,5,0.82,False,False,Referred to other appropriate care,135,213.75
+S3-024,13,Male,Education professional referral,5,3,,0.724,0.789,True,True,True,2,2,True,False,4,3,3,3,4,0.82,False,False,Initiated Clinic anxiety care,135,213.75
+S3-025,15,Female,University-managed public invitation,6,,,0.784,0.795,False,True,False,2,0,False,False,,,,,,,False,False,Not initiated,45,71.25
+S3-026,13,Male,Health professional referral,3,0,,0.742,0.83,True,True,True,2,2,True,False,4,3,2,3,5,0.88,False,False,Initiated Clinic anxiety care,135,213.75
+S3-027,13,Male,University-managed public invitation,9,,,0.783,0.849,False,True,False,2,0,False,False,,,,,,,False,False,Not initiated,45,71.25
+S3-028,12,Male,University-managed public invitation,14,,,0.781,0.781,True,True,False,2,0,False,False,,,,,,,False,False,Not initiated,45,71.25
+S3-029,13,Male,Health professional referral,11,10,,0.721,0.795,True,True,True,2,2,True,False,5,4,4,1,3,0.91,False,False,Initiated Clinic anxiety care,135,213.75
+S3-030,14,Male,Health professional referral,0,2,2,0.751,0.783,True,True,True,2,2,True,True,5,4,5,1,3,0.9,False,False,Referred to other appropriate care,135,213.75
+S3-031,15,Female,Health professional referral,11,11,,0.763,0.803,True,True,True,2,2,True,False,3,5,5,3,4,0.84,False,False,Initiated Clinic anxiety care,135,213.75
+S3-032,15,Female,University-managed public invitation,10,9,,0.711,0.76,True,False,True,2,1,True,False,5,4,3,4,3,0.9,True,False,Initiated Clinic anxiety care,120,190.0
+S3-033,15,Female,University-managed public invitation,18,13,,0.764,0.726,True,True,True,2,2,True,False,3,3,3,3,3,0.92,False,False,Initiated Clinic anxiety care,135,213.75
+S3-034,12,Male,University-managed public invitation,13,10,,0.744,0.75,True,True,True,2,1,True,False,5,3,2,3,4,0.99,False,False,Initiated Clinic anxiety care,120,190.0
+S3-035,12,Female,Education professional referral,8,,,0.727,0.747,False,True,False,2,0,False,False,,,,,,,False,False,Not initiated,45,71.25
+S3-036,13,Male,University-managed public invitation,12,9,,0.745,0.802,True,True,True,2,1,True,False,4,4,4,5,5,0.93,False,False,Initiated Clinic anxiety care,120,190.0
+S3-037,14,Male,Education professional referral,17,17,17,0.772,0.784,True,True,True,2,0,True,True,3,3,1,4,3,0.86,False,False,Referred to other appropriate care,105,166.25
+S3-038,15,Male,University-managed public invitation,9,10,7,0.793,0.761,True,True,True,2,2,True,True,4,5,4,3,3,0.92,False,False,Initiated Clinic anxiety care,135,213.75
+S3-039,13,Male,University-managed public invitation,7,,,0.768,0.756,True,True,False,2,0,False,False,,,,,,,False,False,Not initiated,45,71.25
+S3-040,13,Female,Health professional referral,13,12,9,0.74,0.772,True,True,True,2,2,True,True,2,4,3,5,4,1.0,False,False,Initiated Clinic anxiety care,135,213.75
+S3-041,12,Male,University-managed public invitation,11,15,12,0.738,0.729,True,True,True,2,2,True,True,5,4,5,3,2,0.92,False,False,Referred to other appropriate care,135,213.75
+S3-042,13,Male,Education professional referral,11,,,0.797,0.775,False,True,False,2,0,False,False,,,,,,,False,False,Not initiated,45,71.25
+S3-043,15,Female,Health professional referral,14,,,0.756,0.774,False,False,False,2,0,False,False,,,,,,,False,False,Not initiated,45,71.25
+S3-044,12,Female,University-managed public invitation,10,12,5,0.71,0.772,True,True,True,2,1,True,True,3,3,1,4,1,0.94,False,False,Initiated Clinic anxiety care,120,190.0
+S3-045,15,Male,Education professional referral,5,,,0.813,0.805,False,True,False,2,0,False,False,,,,,,,False,False,Not initiated,45,71.25
+S3-046,15,Female,Health professional referral,8,7,11,0.775,0.751,True,False,True,2,1,True,True,3,5,3,5,4,0.97,False,False,Initiated Clinic anxiety care,120,190.0
+S3-047,14,Female,University-managed public invitation,10,9,8,0.766,0.782,True,False,True,2,2,True,True,5,3,4,4,5,1.0,False,False,Initiated Clinic anxiety care,135,213.75
+S3-048,13,Female,Clinic self-referral,6,8,,0.786,0.8,True,True,True,2,2,True,False,3,3,4,5,3,0.96,False,False,Referred to other appropriate care,135,213.75
+S3-049,15,Female,University-managed public invitation,4,,,0.732,0.818,False,True,False,2,0,False,False,,,,,,,False,False,Not initiated,45,71.25
+S3-050,15,Male,University-managed public invitation,6,6,8,0.778,0.804,True,True,True,2,2,True,True,4,4,3,5,2,0.91,False,False,Initiated Clinic anxiety care,135,213.75
+S3-051,12,Male,University-managed public invitation,14,15,,0.779,0.801,True,True,True,2,2,True,False,4,4,5,5,1,0.82,False,False,Initiated Clinic anxiety care,135,213.75
+S3-052,12,Male,University-managed public invitation,7,,,0.783,0.809,False,True,False,2,0,False,False,,,,,,,False,False,Not initiated,45,71.25
+S3-053,12,Male,Education professional referral,9,,,0.741,0.806,False,True,False,2,0,False,False,,,,,,,False,False,Not initiated,45,71.25
+S3-054,14,Female,University-managed public invitation,16,14,,0.753,0.785,True,True,True,2,2,True,False,2,5,5,2,4,0.87,False,False,Referred to other appropriate care,135,213.75
+S3-055,13,Male,Health professional referral,10,7,,0.739,0.786,True,True,True,2,1,True,False,4,5,5,3,4,1.0,False,False,Initiated Clinic anxiety care,120,190.0
+S3-056,13,Male,Clinic self-referral,14,,,0.742,0.817,False,True,False,2,0,False,False,,,,,,,False,False,Not initiated,45,71.25
+S3-057,12,Male,Health professional referral,9,,,0.756,0.777,True,False,False,2,0,False,False,,,,,,,False,False,Not initiated,45,71.25
+S3-058,13,Male,Clinic self-referral,3,0,0,0.761,0.811,True,True,True,2,1,True,True,3,5,5,3,3,0.93,False,False,Initiated Clinic anxiety care,120,190.0
+S3-059,12,Male,Health professional referral,8,,,0.763,0.786,False,False,False,2,0,False,False,,,,,,,False,False,Not initiated,45,71.25
+S3-060,15,Male,Clinic self-referral,12,,,0.81,0.773,True,True,False,2,0,False,False,,,,,,,False,False,Not initiated,45,71.25
+S3-061,15,Female,Clinic self-referral,13,15,11,0.794,0.796,True,True,True,2,2,True,True,4,4,2,3,4,0.82,False,False,Initiated Clinic anxiety care,135,213.75
+S3-062,12,Male,Clinic self-referral,15,,,0.759,0.747,True,False,False,2,0,False,False,,,,,,,False,False,Not initiated,45,71.25
+S3-063,14,Female,University-managed public invitation,8,6,7,0.782,0.778,True,True,True,2,2,True,True,4,4,5,5,3,0.89,False,False,Initiated Clinic anxiety care,135,213.75
+S3-064,12,Female,Clinic self-referral,5,2,,0.762,0.833,True,True,True,2,2,True,False,2,4,5,5,2,0.9,False,False,Initiated Clinic anxiety care,135,213.75
+S3-065,12,Female,University-managed public invitation,11,,,0.782,0.782,False,True,False,2,0,False,False,,,,,,,False,False,Not initiated,45,71.25
+S3-066,14,Female,Health professional referral,9,4,5,0.756,0.764,True,True,True,2,2,True,True,3,1,1,5,3,0.92,False,False,Initiated Clinic anxiety care,135,213.75
+S3-067,14,Male,Clinic self-referral,17,18,19,0.699,0.808,True,True,True,2,2,True,True,5,4,3,1,4,0.91,False,False,Referred to other appropriate care,135,213.75
+S3-068,15,Female,Health professional referral,7,6,6,0.777,0.807,True,False,True,2,2,True,True,4,4,3,5,4,0.88,False,False,No routine treatment started within 12 weeks,135,213.75
+S3-069,13,Male,University-managed public invitation,9,8,,0.706,0.782,True,True,True,2,2,False,False,5,2,1,3,5,0.89,False,False,Referred to other appropriate care,105,166.25
+S3-070,15,Male,Health professional referral,11,10,9,0.729,0.77,True,True,True,2,2,False,False,4,4,5,5,5,1.0,False,False,Initiated Clinic anxiety care,105,166.25
+S3-071,15,Female,Clinic self-referral,14,11,16,0.772,0.789,True,True,True,2,2,False,False,2,4,2,1,3,0.9,True,False,Initiated Clinic anxiety care,105,166.25
+S3-072,14,Female,University-managed public invitation,10,8,13,0.675,0.74,True,True,True,2,2,False,False,4,4,4,5,4,0.9,False,False,Initiated Clinic anxiety care,105,166.25
+S3-073,13,Male,Clinic self-referral,12,,,0.76,0.726,False,False,False,2,0,False,False,,,,,,,False,False,Not initiated,45,71.25
+S3-074,15,Female,Clinic self-referral,13,15,,0.716,0.793,True,False,True,2,2,False,False,3,1,3,4,4,0.96,False,False,Initiated Clinic anxiety care,105,166.25
+S3-075,14,Male,Education professional referral,10,10,5,0.741,0.769,True,True,True,2,2,False,False,3,3,4,4,4,1.0,False,False,Initiated Clinic anxiety care,105,166.25
+S3-076,14,Male,University-managed public invitation,12,,,0.762,0.815,False,True,False,2,0,False,False,,,,,,,False,False,Not initiated,45,71.25
+S3-077,15,Female,University-managed public invitation,12,8,9,0.802,0.754,True,False,True,2,2,False,False,3,5,1,3,5,0.96,False,False,Initiated Clinic anxiety care,105,166.25
+S3-078,15,Male,Education professional referral,10,,10,0.796,0.801,True,True,True,2,2,False,True,3,5,3,5,1,1.0,False,False,Initiated Clinic anxiety care,105,166.25
+S3-079,15,Female,Education professional referral,7,2,6,0.778,0.789,True,True,True,2,2,False,False,4,3,4,5,4,0.94,False,False,Referred to other appropriate care,105,166.25
+S3-080,12,Female,Education professional referral,8,8,8,0.777,0.798,True,True,True,2,2,False,False,3,5,3,4,4,0.9,False,False,Initiated Clinic anxiety care,105,166.25

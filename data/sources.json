@@ -1,0 +1,212 @@
+[
+  {
+    "id": "proposal",
+    "label": "TAYA proposal (project design)",
+    "url": "",
+    "type": "Project source",
+    "note": "Project design, samples, attributes, outcomes and progression thresholds come from the current TAYA proposal."
+  },
+  {
+    "id": "uonclinic",
+    "label": "University of Newcastle Psychology Clinic",
+    "url": "https://www.newcastle.edu.au/engage/school-and-community-programs/clinics/psychology-clinic",
+    "type": "Official service source",
+    "note": "Clinic role, service scope, referral routes, staff supervision/registration, current fees, location and service boundaries."
+  },
+  {
+    "id": "wait",
+    "label": "Subotic-Kerry et al. (2025), BMJ Open",
+    "url": "https://bmjopen.bmj.com/content/15/3/e087342",
+    "type": "Peer-reviewed",
+    "note": "Australian adolescents waiting for anxiety/depression treatment: mean wait 99.6 days; 85.2% considered wait too long."
+  },
+  {
+    "id": "whilewait",
+    "label": "O'Dea et al. (2026), JMIR Formative Research",
+    "url": "https://formative.jmir.org/2026/1/e87067",
+    "type": "Peer-reviewed service-design study",
+    "note": "While We Wait is formative Australian service-design work targeting the period after GP referral while adolescents await treatment; it supports studying wait-period support without establishing clinical effectiveness."
+  },
+  {
+    "id": "platell",
+    "label": "Platell et al. (2020/2021), adolescent service access studies",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32153067/",
+    "type": "Peer-reviewed",
+    "note": "Australian adolescent evidence identifies intake, service environment, resourcing and client-centred care as determinants of access and continued use."
+  },
+  {
+    "id": "schnyder",
+    "label": "Schnyder et al. (2019), adolescent-parent agreement",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8061128/",
+    "type": "Peer-reviewed",
+    "note": "National Australian 13-17 adolescent-parent dyads showed limited agreement on perceived need and barriers, supporting separate youth and parent perspectives."
+  },
+  {
+    "id": "bradford",
+    "label": "Bradford & Rickwood (2014), delivery-mode preferences",
+    "url": "https://doi.org/10.1111/camh.12002",
+    "type": "Peer-reviewed",
+    "note": "Australian 15-19-year-olds did not uniformly prefer online mental-health care; face-to-face had the strongest help-seeking intention in the study scenario."
+  },
+  {
+    "id": "msekereview",
+    "label": "Mseke et al. (2023), rural/remote youth mode preferences",
+    "url": "https://doi.org/10.1111/ajr.12961",
+    "type": "Systematic review",
+    "note": "Only four studies met criteria; three reported face-to-face preference while telehealth was valued as an adjunct, supporting empirical mode testing rather than assumptions."
+  },
+  {
+    "id": "liew",
+    "label": "Liew et al. (2026), stepped care in Australian child/youth mental health",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42449495/",
+    "type": "Peer-reviewed",
+    "note": "Discusses current developments and challenges adapting stepped care for Australian child and youth mental-health services."
+  },
+  {
+    "id": "headspaceeval",
+    "label": "KPMG national headspace evaluation (2022)",
+    "url": "https://www.health.gov.au/resources/publications/evaluation-of-the-national-headspace-program?language=en",
+    "type": "Independent government-commissioned evaluation",
+    "note": "Documents headspace service implementation, access and workforce issues; used as system context rather than a causal treatment-effect source."
+  },
+  {
+    "id": "kidshubseval",
+    "label": "Medicare Mental Health Kids Hubs evaluation (2026)",
+    "url": "https://www.health.gov.au/resources/publications/final-evaluation-report-of-the-medicare-mental-health-kids-hubs-initiative?language=en",
+    "type": "Independent government-commissioned evaluation",
+    "note": "Current national evaluation of the Kids Hubs initiative; relevant to family-centred early intervention, service integration and the 0-12 age boundary."
+  },
+  {
+    "id": "kan",
+    "label": "Kan et al. (2025), Australian Journal of Psychology",
+    "url": "https://doi.org/10.1080/00049530.2025.2509649",
+    "type": "Peer-reviewed",
+    "note": "Australian practitioner evidence on dissatisfaction, navigation difficulty and waitlists."
+  },
+  {
+    "id": "mseke",
+    "label": "Mseke et al. (2025), Australian Journal of Rural Health",
+    "url": "https://doi.org/10.1111/ajr.70052",
+    "type": "Peer-reviewed",
+    "note": "Youth preferences indicate provider, cost, waiting time and delivery mode are important attributes."
+  },
+  {
+    "id": "ho",
+    "label": "Ho et al. (2025), Applied Health Economics and Health Policy",
+    "url": "https://doi.org/10.1007/s40258-025-00958-9",
+    "type": "Peer-reviewed",
+    "note": "Young adult DCE supports examining cost and trained support; numerical coefficients are not transferred to TAYA."
+  },
+  {
+    "id": "brave2018",
+    "label": "March et al. (2018), JMIR",
+    "url": "https://www.jmir.org/2018/7/e234/",
+    "type": "Peer-reviewed",
+    "note": "Large-scale self-directed youth iCBT dissemination demonstrated scalability and substantial early attrition."
+  },
+  {
+    "id": "senyard",
+    "label": "Senyard et al. (2025), JMIR Pediatrics and Parenting",
+    "url": "https://pediatrics.jmir.org/2025/1/e60523",
+    "type": "Peer-reviewed",
+    "note": "Early engagement in the first two sessions predicted later engagement in BRAVE Self-Help."
+  },
+  {
+    "id": "cbt",
+    "label": "James et al. (2020), Cochrane Review",
+    "url": "https://doi.org/10.1002/14651858.CD013162.pub2",
+    "type": "Systematic review",
+    "note": "CBT is an established evidence-based treatment for child/adolescent anxiety; TAYA does not compare treatment products."
+  },
+  {
+    "id": "parentreview",
+    "label": "Byrne et al. (2023), Clinical Child and Family Psychology Review",
+    "url": "https://doi.org/10.1007/s10567-023-00436-5",
+    "type": "Review",
+    "note": "Parent-involvement evidence is heterogeneous; supports treating parent involvement as a design question rather than assuming one optimal format."
+  },
+  {
+    "id": "headspace",
+    "label": "Rickwood et al. (2023), PLOS ONE",
+    "url": "https://doi.org/10.1371/journal.pone.0282040",
+    "type": "Peer-reviewed",
+    "note": "Large observational headspace cohort; demonstrates scale and youth-specific service infrastructure, not causal treatment effects."
+  },
+  {
+    "id": "betteraccess",
+    "label": "Better Access initiative",
+    "url": "https://www.health.gov.au/our-work/better-access-initiative",
+    "type": "Official service source",
+    "note": "Medicare-supported access to eligible mental-health professionals."
+  },
+  {
+    "id": "phn",
+    "label": "PHN low-intensity mental health services guidance 2026",
+    "url": "https://www.health.gov.au/resources/publications/phn-primary-mental-health-care-guidance-low-intensity-mental-health-services-2026?language=en",
+    "type": "Official policy source",
+    "note": "Supports rapid, low-intensity early intervention within stepped care."
+  },
+  {
+    "id": "headspaceofficial",
+    "label": "headspace",
+    "url": "https://headspace.org.au/our-organisation/who-we-are/",
+    "type": "Official service source",
+    "note": "National youth mental-health service for ages 12-25."
+  },
+  {
+    "id": "eheadspace",
+    "label": "eheadspace / online & phone support",
+    "url": "https://headspace.org.au/online-and-phone-support/connect-with-us/",
+    "type": "Official service source",
+    "note": "Free short-term online/phone mental-health support for ages 12-25 and families."
+  },
+  {
+    "id": "mmhc",
+    "label": "Medicare Mental Health Centres",
+    "url": "https://www.medicarementalhealth.gov.au/finding-help/medicare-mental-health-services",
+    "type": "Official service source",
+    "note": "Free low-threshold support and linkage; no appointment/referral required for Centres."
+  },
+  {
+    "id": "kidshubs",
+    "label": "Medicare Mental Health Kids Hubs",
+    "url": "https://www.medicarementalhealth.gov.au/finding-help/kids-hubs",
+    "type": "Official service source",
+    "note": "Free support for children aged 0-12 and families; relevant age boundary for TAYA."
+  },
+  {
+    "id": "checkin",
+    "label": "Medicare Mental Health Check In",
+    "url": "https://www.health.gov.au/news/medicare-mental-health-check-in-launches-self-guided-service",
+    "type": "Official service source",
+    "note": "Free national low-intensity online support for people aged 16+; relevant age boundary for TAYA."
+  },
+  {
+    "id": "state",
+    "label": "AIHW state and territory community mental-health services",
+    "url": "https://www.aihw.gov.au/mental-health/topic-areas/community-based-services/community-services/state-territory-community-services",
+    "type": "Official data source",
+    "note": "Specialised public community mental-health services, including child/adolescent care."
+  },
+  {
+    "id": "system",
+    "label": "AIHW: Australia’s mental health system",
+    "url": "https://www.aihw.gov.au/mental-health/overview/australias-mental-health-system",
+    "type": "Official system source",
+    "note": "Overview of public, private and community mental-health service architecture."
+  },
+  {
+    "id": "kidshelpline",
+    "label": "Kids Helpline",
+    "url": "https://kidshelpline.com.au/",
+    "type": "Official service source",
+    "note": "National counselling and support service for young people; broader than a scheduled anxiety-treatment pathway."
+  },
+  {
+    "id": "beyondblue",
+    "label": "Beyond Blue",
+    "url": "https://www.beyondblue.org.au/get-support",
+    "type": "Official service source",
+    "note": "Mental-health information and support; broader than a scheduled anxiety-treatment pathway."
+  }
+]

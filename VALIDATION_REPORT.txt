@@ -1,0 +1,42 @@
+TAYA-STEPS-DEMO validation report
+Date: 24 August 2026
+
+Fixes applied
+- Added missing Study 1 developmentThemeBox container.
+- Added missing Study 3 qualitativeSummary container.
+- Prevented a dynamic-rendering error from replacing the whole application.
+- Wired tabs before asynchronous data loading.
+- Resolved data paths relative to app.js so subdirectory deployments work.
+- Added cache-busting version query strings for CSS/JavaScript.
+- Added direct Study 3 -> TAYA-STEPS action that loads the 80-dyad configuration.
+- Added resilient browser-only journey storage fallback.
+
+Static validation
+- app.js syntax: PASS
+- simulation.js syntax: PASS
+- unresolved static/dynamic DOM references: 0
+- all required local HTTP assets: HTTP 200
+- Study 1 pilot dyads: 100
+- Study 2 matched dyads: 1,500
+- Study 3 synthetic dyads: 80
+- Study 3 engagement exercises: 7
+- Study 3 qualitative synthetic records: 33
+
+Browser interaction validation
+Using headless Chromium with the application files and data requests routed exactly to the deployed relative paths:
+- Initial data load: PASS, no load-error banner
+- All nine top tabs: PASS
+- Study 1 two-stage choice + perspective switch + new task: PASS
+- Study 2 matched youth/parent task + concordance: PASS
+- TAYA-STEPS recalculation + saved scenario comparison: PASS
+- Study 3 -> TAYA-STEPS 80-dyad configuration: PASS
+- Study 3 seven exercise accordions: PASS
+- Study 3 80-participant browser: PASS
+- Go/Modify/Stop stress-test toggle: PASS
+- Participant journey from referral through 12-week follow-up: PASS
+- Sources/provenance rendering: PASS
+- Browser page errors during tested interactions: 0
+- Browser console errors during tested interactions: 0
+
+Deployment note
+Upload the ZIP contents directly at the GitHub Pages repository/published-folder root. Do not preserve an extra enclosing folder unless it is intended to be part of the public URL.

@@ -1,0 +1,800 @@
+dyad_id,stage,status,synthetic_week
+S3-001,Enquiry,Completed,-2
+S3-001,Preliminary screen,Completed,-1
+S3-001,Eligibility/safety assessment,Completed,0
+S3-001,Evaluation consent/assent,Completed,0
+S3-001,Fixed configuration offered,Completed,0
+S3-001,Youth acceptance recorded,No,0
+S3-001,Parent endorsement recorded,Yes,0
+S3-001,Commencement,No,0
+S3-002,Enquiry,Completed,-2
+S3-002,Preliminary screen,Completed,-1
+S3-002,Eligibility/safety assessment,Completed,0
+S3-002,Evaluation consent/assent,Completed,0
+S3-002,Fixed configuration offered,Completed,0
+S3-002,Youth acceptance recorded,No,0
+S3-002,Parent endorsement recorded,Yes,0
+S3-002,Commencement,No,0
+S3-003,Enquiry,Completed,-2
+S3-003,Preliminary screen,Completed,-1
+S3-003,Eligibility/safety assessment,Completed,0
+S3-003,Evaluation consent/assent,Completed,0
+S3-003,Fixed configuration offered,Completed,0
+S3-003,Youth acceptance recorded,Yes,0
+S3-003,Parent endorsement recorded,Yes,0
+S3-003,Commencement,Yes,0
+S3-003,Routine Clinic anxiety care,Initiated/recorded descriptively,1
+S3-003,Six-week pathway review,Completed,6
+S3-003,12-week research follow-up,Completed,12
+S3-004,Enquiry,Completed,-2
+S3-004,Preliminary screen,Completed,-1
+S3-004,Eligibility/safety assessment,Completed,0
+S3-004,Evaluation consent/assent,Completed,0
+S3-004,Fixed configuration offered,Completed,0
+S3-004,Youth acceptance recorded,Yes,0
+S3-004,Parent endorsement recorded,Yes,0
+S3-004,Commencement,Yes,0
+S3-004,Routine Clinic anxiety care,Initiated/recorded descriptively,1
+S3-004,Six-week pathway review,Completed,6
+S3-004,12-week research follow-up,Completed,12
+S3-005,Enquiry,Completed,-2
+S3-005,Preliminary screen,Completed,-1
+S3-005,Eligibility/safety assessment,Completed,0
+S3-005,Evaluation consent/assent,Completed,0
+S3-005,Fixed configuration offered,Completed,0
+S3-005,Youth acceptance recorded,Yes,0
+S3-005,Parent endorsement recorded,Yes,0
+S3-005,Commencement,Yes,0
+S3-005,Routine Clinic anxiety care,Referred to other appropriate care,1
+S3-005,Six-week pathway review,Completed,6
+S3-005,12-week research follow-up,Completed,12
+S3-006,Enquiry,Completed,-2
+S3-006,Preliminary screen,Completed,-1
+S3-006,Eligibility/safety assessment,Completed,0
+S3-006,Evaluation consent/assent,Completed,0
+S3-006,Fixed configuration offered,Completed,0
+S3-006,Youth acceptance recorded,Yes,0
+S3-006,Parent endorsement recorded,Yes,0
+S3-006,Commencement,No,0
+S3-007,Enquiry,Completed,-2
+S3-007,Preliminary screen,Completed,-1
+S3-007,Eligibility/safety assessment,Completed,0
+S3-007,Evaluation consent/assent,Completed,0
+S3-007,Fixed configuration offered,Completed,0
+S3-007,Youth acceptance recorded,No,0
+S3-007,Parent endorsement recorded,Yes,0
+S3-007,Commencement,No,0
+S3-008,Enquiry,Completed,-2
+S3-008,Preliminary screen,Completed,-1
+S3-008,Eligibility/safety assessment,Completed,0
+S3-008,Evaluation consent/assent,Completed,0
+S3-008,Fixed configuration offered,Completed,0
+S3-008,Youth acceptance recorded,Yes,0
+S3-008,Parent endorsement recorded,Yes,0
+S3-008,Commencement,Yes,0
+S3-008,Routine Clinic anxiety care,Initiated/recorded descriptively,1
+S3-008,Six-week pathway review,Completed,6
+S3-008,12-week research follow-up,Completed,12
+S3-009,Enquiry,Completed,-2
+S3-009,Preliminary screen,Completed,-1
+S3-009,Eligibility/safety assessment,Completed,0
+S3-009,Evaluation consent/assent,Completed,0
+S3-009,Fixed configuration offered,Completed,0
+S3-009,Youth acceptance recorded,Yes,0
+S3-009,Parent endorsement recorded,No,0
+S3-009,Commencement,No,0
+S3-010,Enquiry,Completed,-2
+S3-010,Preliminary screen,Completed,-1
+S3-010,Eligibility/safety assessment,Completed,0
+S3-010,Evaluation consent/assent,Completed,0
+S3-010,Fixed configuration offered,Completed,0
+S3-010,Youth acceptance recorded,No,0
+S3-010,Parent endorsement recorded,Yes,0
+S3-010,Commencement,No,0
+S3-011,Enquiry,Completed,-2
+S3-011,Preliminary screen,Completed,-1
+S3-011,Eligibility/safety assessment,Completed,0
+S3-011,Evaluation consent/assent,Completed,0
+S3-011,Fixed configuration offered,Completed,0
+S3-011,Youth acceptance recorded,Yes,0
+S3-011,Parent endorsement recorded,No,0
+S3-011,Commencement,Yes,0
+S3-011,Routine Clinic anxiety care,Initiated/recorded descriptively,1
+S3-011,Six-week pathway review,Completed,6
+S3-011,12-week research follow-up,Completed,12
+S3-012,Enquiry,Completed,-2
+S3-012,Preliminary screen,Completed,-1
+S3-012,Eligibility/safety assessment,Completed,0
+S3-012,Evaluation consent/assent,Completed,0
+S3-012,Fixed configuration offered,Completed,0
+S3-012,Youth acceptance recorded,Yes,0
+S3-012,Parent endorsement recorded,Yes,0
+S3-012,Commencement,No,0
+S3-013,Enquiry,Completed,-2
+S3-013,Preliminary screen,Completed,-1
+S3-013,Eligibility/safety assessment,Completed,0
+S3-013,Evaluation consent/assent,Completed,0
+S3-013,Fixed configuration offered,Completed,0
+S3-013,Youth acceptance recorded,Yes,0
+S3-013,Parent endorsement recorded,Yes,0
+S3-013,Commencement,Yes,0
+S3-013,Routine Clinic anxiety care,Initiated/recorded descriptively,1
+S3-013,Six-week pathway review,Completed,6
+S3-013,12-week research follow-up,Not completed,12
+S3-014,Enquiry,Completed,-2
+S3-014,Preliminary screen,Completed,-1
+S3-014,Eligibility/safety assessment,Completed,0
+S3-014,Evaluation consent/assent,Completed,0
+S3-014,Fixed configuration offered,Completed,0
+S3-014,Youth acceptance recorded,Yes,0
+S3-014,Parent endorsement recorded,Yes,0
+S3-014,Commencement,Yes,0
+S3-014,Routine Clinic anxiety care,No routine treatment started within 12 weeks,1
+S3-014,Six-week pathway review,Completed,6
+S3-014,12-week research follow-up,Completed,12
+S3-015,Enquiry,Completed,-2
+S3-015,Preliminary screen,Completed,-1
+S3-015,Eligibility/safety assessment,Completed,0
+S3-015,Evaluation consent/assent,Completed,0
+S3-015,Fixed configuration offered,Completed,0
+S3-015,Youth acceptance recorded,Yes,0
+S3-015,Parent endorsement recorded,Yes,0
+S3-015,Commencement,Yes,0
+S3-015,Routine Clinic anxiety care,Initiated/recorded descriptively,1
+S3-015,Six-week pathway review,Completed,6
+S3-015,12-week research follow-up,Completed,12
+S3-016,Enquiry,Completed,-2
+S3-016,Preliminary screen,Completed,-1
+S3-016,Eligibility/safety assessment,Completed,0
+S3-016,Evaluation consent/assent,Completed,0
+S3-016,Fixed configuration offered,Completed,0
+S3-016,Youth acceptance recorded,Yes,0
+S3-016,Parent endorsement recorded,Yes,0
+S3-016,Commencement,Yes,0
+S3-016,Routine Clinic anxiety care,Initiated/recorded descriptively,1
+S3-016,Six-week pathway review,Completed,6
+S3-016,12-week research follow-up,Not completed,12
+S3-017,Enquiry,Completed,-2
+S3-017,Preliminary screen,Completed,-1
+S3-017,Eligibility/safety assessment,Completed,0
+S3-017,Evaluation consent/assent,Completed,0
+S3-017,Fixed configuration offered,Completed,0
+S3-017,Youth acceptance recorded,Yes,0
+S3-017,Parent endorsement recorded,Yes,0
+S3-017,Commencement,Yes,0
+S3-017,Routine Clinic anxiety care,Initiated/recorded descriptively,1
+S3-017,Six-week pathway review,Completed,6
+S3-017,12-week research follow-up,Not completed,12
+S3-018,Enquiry,Completed,-2
+S3-018,Preliminary screen,Completed,-1
+S3-018,Eligibility/safety assessment,Completed,0
+S3-018,Evaluation consent/assent,Completed,0
+S3-018,Fixed configuration offered,Completed,0
+S3-018,Youth acceptance recorded,Yes,0
+S3-018,Parent endorsement recorded,Yes,0
+S3-018,Commencement,Yes,0
+S3-018,Routine Clinic anxiety care,Initiated/recorded descriptively,1
+S3-018,Six-week pathway review,Completed,6
+S3-018,12-week research follow-up,Completed,12
+S3-019,Enquiry,Completed,-2
+S3-019,Preliminary screen,Completed,-1
+S3-019,Eligibility/safety assessment,Completed,0
+S3-019,Evaluation consent/assent,Completed,0
+S3-019,Fixed configuration offered,Completed,0
+S3-019,Youth acceptance recorded,Yes,0
+S3-019,Parent endorsement recorded,Yes,0
+S3-019,Commencement,Yes,0
+S3-019,Routine Clinic anxiety care,Referred to other appropriate care,1
+S3-019,Six-week pathway review,Completed,6
+S3-019,12-week research follow-up,Not completed,12
+S3-020,Enquiry,Completed,-2
+S3-020,Preliminary screen,Completed,-1
+S3-020,Eligibility/safety assessment,Completed,0
+S3-020,Evaluation consent/assent,Completed,0
+S3-020,Fixed configuration offered,Completed,0
+S3-020,Youth acceptance recorded,Yes,0
+S3-020,Parent endorsement recorded,Yes,0
+S3-020,Commencement,Yes,0
+S3-020,Routine Clinic anxiety care,Initiated/recorded descriptively,1
+S3-020,Six-week pathway review,Completed,6
+S3-020,12-week research follow-up,Not completed,12
+S3-021,Enquiry,Completed,-2
+S3-021,Preliminary screen,Completed,-1
+S3-021,Eligibility/safety assessment,Completed,0
+S3-021,Evaluation consent/assent,Completed,0
+S3-021,Fixed configuration offered,Completed,0
+S3-021,Youth acceptance recorded,Yes,0
+S3-021,Parent endorsement recorded,Yes,0
+S3-021,Commencement,Yes,0
+S3-021,Routine Clinic anxiety care,Initiated/recorded descriptively,1
+S3-021,Six-week pathway review,Completed,6
+S3-021,12-week research follow-up,Completed,12
+S3-022,Enquiry,Completed,-2
+S3-022,Preliminary screen,Completed,-1
+S3-022,Eligibility/safety assessment,Completed,0
+S3-022,Evaluation consent/assent,Completed,0
+S3-022,Fixed configuration offered,Completed,0
+S3-022,Youth acceptance recorded,No,0
+S3-022,Parent endorsement recorded,Yes,0
+S3-022,Commencement,No,0
+S3-023,Enquiry,Completed,-2
+S3-023,Preliminary screen,Completed,-1
+S3-023,Eligibility/safety assessment,Completed,0
+S3-023,Evaluation consent/assent,Completed,0
+S3-023,Fixed configuration offered,Completed,0
+S3-023,Youth acceptance recorded,Yes,0
+S3-023,Parent endorsement recorded,Yes,0
+S3-023,Commencement,Yes,0
+S3-023,Routine Clinic anxiety care,Referred to other appropriate care,1
+S3-023,Six-week pathway review,Completed,6
+S3-023,12-week research follow-up,Completed,12
+S3-024,Enquiry,Completed,-2
+S3-024,Preliminary screen,Completed,-1
+S3-024,Eligibility/safety assessment,Completed,0
+S3-024,Evaluation consent/assent,Completed,0
+S3-024,Fixed configuration offered,Completed,0
+S3-024,Youth acceptance recorded,Yes,0
+S3-024,Parent endorsement recorded,Yes,0
+S3-024,Commencement,Yes,0
+S3-024,Routine Clinic anxiety care,Initiated/recorded descriptively,1
+S3-024,Six-week pathway review,Completed,6
+S3-024,12-week research follow-up,Not completed,12
+S3-025,Enquiry,Completed,-2
+S3-025,Preliminary screen,Completed,-1
+S3-025,Eligibility/safety assessment,Completed,0
+S3-025,Evaluation consent/assent,Completed,0
+S3-025,Fixed configuration offered,Completed,0
+S3-025,Youth acceptance recorded,No,0
+S3-025,Parent endorsement recorded,Yes,0
+S3-025,Commencement,No,0
+S3-026,Enquiry,Completed,-2
+S3-026,Preliminary screen,Completed,-1
+S3-026,Eligibility/safety assessment,Completed,0
+S3-026,Evaluation consent/assent,Completed,0
+S3-026,Fixed configuration offered,Completed,0
+S3-026,Youth acceptance recorded,Yes,0
+S3-026,Parent endorsement recorded,Yes,0
+S3-026,Commencement,Yes,0
+S3-026,Routine Clinic anxiety care,Initiated/recorded descriptively,1
+S3-026,Six-week pathway review,Completed,6
+S3-026,12-week research follow-up,Not completed,12
+S3-027,Enquiry,Completed,-2
+S3-027,Preliminary screen,Completed,-1
+S3-027,Eligibility/safety assessment,Completed,0
+S3-027,Evaluation consent/assent,Completed,0
+S3-027,Fixed configuration offered,Completed,0
+S3-027,Youth acceptance recorded,No,0
+S3-027,Parent endorsement recorded,Yes,0
+S3-027,Commencement,No,0
+S3-028,Enquiry,Completed,-2
+S3-028,Preliminary screen,Completed,-1
+S3-028,Eligibility/safety assessment,Completed,0
+S3-028,Evaluation consent/assent,Completed,0
+S3-028,Fixed configuration offered,Completed,0
+S3-028,Youth acceptance recorded,Yes,0
+S3-028,Parent endorsement recorded,Yes,0
+S3-028,Commencement,No,0
+S3-029,Enquiry,Completed,-2
+S3-029,Preliminary screen,Completed,-1
+S3-029,Eligibility/safety assessment,Completed,0
+S3-029,Evaluation consent/assent,Completed,0
+S3-029,Fixed configuration offered,Completed,0
+S3-029,Youth acceptance recorded,Yes,0
+S3-029,Parent endorsement recorded,Yes,0
+S3-029,Commencement,Yes,0
+S3-029,Routine Clinic anxiety care,Initiated/recorded descriptively,1
+S3-029,Six-week pathway review,Completed,6
+S3-029,12-week research follow-up,Not completed,12
+S3-030,Enquiry,Completed,-2
+S3-030,Preliminary screen,Completed,-1
+S3-030,Eligibility/safety assessment,Completed,0
+S3-030,Evaluation consent/assent,Completed,0
+S3-030,Fixed configuration offered,Completed,0
+S3-030,Youth acceptance recorded,Yes,0
+S3-030,Parent endorsement recorded,Yes,0
+S3-030,Commencement,Yes,0
+S3-030,Routine Clinic anxiety care,Referred to other appropriate care,1
+S3-030,Six-week pathway review,Completed,6
+S3-030,12-week research follow-up,Completed,12
+S3-031,Enquiry,Completed,-2
+S3-031,Preliminary screen,Completed,-1
+S3-031,Eligibility/safety assessment,Completed,0
+S3-031,Evaluation consent/assent,Completed,0
+S3-031,Fixed configuration offered,Completed,0
+S3-031,Youth acceptance recorded,Yes,0
+S3-031,Parent endorsement recorded,Yes,0
+S3-031,Commencement,Yes,0
+S3-031,Routine Clinic anxiety care,Initiated/recorded descriptively,1
+S3-031,Six-week pathway review,Completed,6
+S3-031,12-week research follow-up,Not completed,12
+S3-032,Enquiry,Completed,-2
+S3-032,Preliminary screen,Completed,-1
+S3-032,Eligibility/safety assessment,Completed,0
+S3-032,Evaluation consent/assent,Completed,0
+S3-032,Fixed configuration offered,Completed,0
+S3-032,Youth acceptance recorded,Yes,0
+S3-032,Parent endorsement recorded,No,0
+S3-032,Commencement,Yes,0
+S3-032,Routine Clinic anxiety care,Initiated/recorded descriptively,1
+S3-032,Six-week pathway review,Completed,6
+S3-032,12-week research follow-up,Not completed,12
+S3-033,Enquiry,Completed,-2
+S3-033,Preliminary screen,Completed,-1
+S3-033,Eligibility/safety assessment,Completed,0
+S3-033,Evaluation consent/assent,Completed,0
+S3-033,Fixed configuration offered,Completed,0
+S3-033,Youth acceptance recorded,Yes,0
+S3-033,Parent endorsement recorded,Yes,0
+S3-033,Commencement,Yes,0
+S3-033,Routine Clinic anxiety care,Initiated/recorded descriptively,1
+S3-033,Six-week pathway review,Completed,6
+S3-033,12-week research follow-up,Not completed,12
+S3-034,Enquiry,Completed,-2
+S3-034,Preliminary screen,Completed,-1
+S3-034,Eligibility/safety assessment,Completed,0
+S3-034,Evaluation consent/assent,Completed,0
+S3-034,Fixed configuration offered,Completed,0
+S3-034,Youth acceptance recorded,Yes,0
+S3-034,Parent endorsement recorded,Yes,0
+S3-034,Commencement,Yes,0
+S3-034,Routine Clinic anxiety care,Initiated/recorded descriptively,1
+S3-034,Six-week pathway review,Completed,6
+S3-034,12-week research follow-up,Not completed,12
+S3-035,Enquiry,Completed,-2
+S3-035,Preliminary screen,Completed,-1
+S3-035,Eligibility/safety assessment,Completed,0
+S3-035,Evaluation consent/assent,Completed,0
+S3-035,Fixed configuration offered,Completed,0
+S3-035,Youth acceptance recorded,No,0
+S3-035,Parent endorsement recorded,Yes,0
+S3-035,Commencement,No,0
+S3-036,Enquiry,Completed,-2
+S3-036,Preliminary screen,Completed,-1
+S3-036,Eligibility/safety assessment,Completed,0
+S3-036,Evaluation consent/assent,Completed,0
+S3-036,Fixed configuration offered,Completed,0
+S3-036,Youth acceptance recorded,Yes,0
+S3-036,Parent endorsement recorded,Yes,0
+S3-036,Commencement,Yes,0
+S3-036,Routine Clinic anxiety care,Initiated/recorded descriptively,1
+S3-036,Six-week pathway review,Completed,6
+S3-036,12-week research follow-up,Not completed,12
+S3-037,Enquiry,Completed,-2
+S3-037,Preliminary screen,Completed,-1
+S3-037,Eligibility/safety assessment,Completed,0
+S3-037,Evaluation consent/assent,Completed,0
+S3-037,Fixed configuration offered,Completed,0
+S3-037,Youth acceptance recorded,Yes,0
+S3-037,Parent endorsement recorded,Yes,0
+S3-037,Commencement,Yes,0
+S3-037,Routine Clinic anxiety care,Referred to other appropriate care,1
+S3-037,Six-week pathway review,Completed,6
+S3-037,12-week research follow-up,Completed,12
+S3-038,Enquiry,Completed,-2
+S3-038,Preliminary screen,Completed,-1
+S3-038,Eligibility/safety assessment,Completed,0
+S3-038,Evaluation consent/assent,Completed,0
+S3-038,Fixed configuration offered,Completed,0
+S3-038,Youth acceptance recorded,Yes,0
+S3-038,Parent endorsement recorded,Yes,0
+S3-038,Commencement,Yes,0
+S3-038,Routine Clinic anxiety care,Initiated/recorded descriptively,1
+S3-038,Six-week pathway review,Completed,6
+S3-038,12-week research follow-up,Completed,12
+S3-039,Enquiry,Completed,-2
+S3-039,Preliminary screen,Completed,-1
+S3-039,Eligibility/safety assessment,Completed,0
+S3-039,Evaluation consent/assent,Completed,0
+S3-039,Fixed configuration offered,Completed,0
+S3-039,Youth acceptance recorded,Yes,0
+S3-039,Parent endorsement recorded,Yes,0
+S3-039,Commencement,No,0
+S3-040,Enquiry,Completed,-2
+S3-040,Preliminary screen,Completed,-1
+S3-040,Eligibility/safety assessment,Completed,0
+S3-040,Evaluation consent/assent,Completed,0
+S3-040,Fixed configuration offered,Completed,0
+S3-040,Youth acceptance recorded,Yes,0
+S3-040,Parent endorsement recorded,Yes,0
+S3-040,Commencement,Yes,0
+S3-040,Routine Clinic anxiety care,Initiated/recorded descriptively,1
+S3-040,Six-week pathway review,Completed,6
+S3-040,12-week research follow-up,Completed,12
+S3-041,Enquiry,Completed,-2
+S3-041,Preliminary screen,Completed,-1
+S3-041,Eligibility/safety assessment,Completed,0
+S3-041,Evaluation consent/assent,Completed,0
+S3-041,Fixed configuration offered,Completed,0
+S3-041,Youth acceptance recorded,Yes,0
+S3-041,Parent endorsement recorded,Yes,0
+S3-041,Commencement,Yes,0
+S3-041,Routine Clinic anxiety care,Referred to other appropriate care,1
+S3-041,Six-week pathway review,Completed,6
+S3-041,12-week research follow-up,Completed,12
+S3-042,Enquiry,Completed,-2
+S3-042,Preliminary screen,Completed,-1
+S3-042,Eligibility/safety assessment,Completed,0
+S3-042,Evaluation consent/assent,Completed,0
+S3-042,Fixed configuration offered,Completed,0
+S3-042,Youth acceptance recorded,No,0
+S3-042,Parent endorsement recorded,Yes,0
+S3-042,Commencement,No,0
+S3-043,Enquiry,Completed,-2
+S3-043,Preliminary screen,Completed,-1
+S3-043,Eligibility/safety assessment,Completed,0
+S3-043,Evaluation consent/assent,Completed,0
+S3-043,Fixed configuration offered,Completed,0
+S3-043,Youth acceptance recorded,No,0
+S3-043,Parent endorsement recorded,No,0
+S3-043,Commencement,No,0
+S3-044,Enquiry,Completed,-2
+S3-044,Preliminary screen,Completed,-1
+S3-044,Eligibility/safety assessment,Completed,0
+S3-044,Evaluation consent/assent,Completed,0
+S3-044,Fixed configuration offered,Completed,0
+S3-044,Youth acceptance recorded,Yes,0
+S3-044,Parent endorsement recorded,Yes,0
+S3-044,Commencement,Yes,0
+S3-044,Routine Clinic anxiety care,Initiated/recorded descriptively,1
+S3-044,Six-week pathway review,Completed,6
+S3-044,12-week research follow-up,Completed,12
+S3-045,Enquiry,Completed,-2
+S3-045,Preliminary screen,Completed,-1
+S3-045,Eligibility/safety assessment,Completed,0
+S3-045,Evaluation consent/assent,Completed,0
+S3-045,Fixed configuration offered,Completed,0
+S3-045,Youth acceptance recorded,No,0
+S3-045,Parent endorsement recorded,Yes,0
+S3-045,Commencement,No,0
+S3-046,Enquiry,Completed,-2
+S3-046,Preliminary screen,Completed,-1
+S3-046,Eligibility/safety assessment,Completed,0
+S3-046,Evaluation consent/assent,Completed,0
+S3-046,Fixed configuration offered,Completed,0
+S3-046,Youth acceptance recorded,Yes,0
+S3-046,Parent endorsement recorded,No,0
+S3-046,Commencement,Yes,0
+S3-046,Routine Clinic anxiety care,Initiated/recorded descriptively,1
+S3-046,Six-week pathway review,Completed,6
+S3-046,12-week research follow-up,Completed,12
+S3-047,Enquiry,Completed,-2
+S3-047,Preliminary screen,Completed,-1
+S3-047,Eligibility/safety assessment,Completed,0
+S3-047,Evaluation consent/assent,Completed,0
+S3-047,Fixed configuration offered,Completed,0
+S3-047,Youth acceptance recorded,Yes,0
+S3-047,Parent endorsement recorded,No,0
+S3-047,Commencement,Yes,0
+S3-047,Routine Clinic anxiety care,Initiated/recorded descriptively,1
+S3-047,Six-week pathway review,Completed,6
+S3-047,12-week research follow-up,Completed,12
+S3-048,Enquiry,Completed,-2
+S3-048,Preliminary screen,Completed,-1
+S3-048,Eligibility/safety assessment,Completed,0
+S3-048,Evaluation consent/assent,Completed,0
+S3-048,Fixed configuration offered,Completed,0
+S3-048,Youth acceptance recorded,Yes,0
+S3-048,Parent endorsement recorded,Yes,0
+S3-048,Commencement,Yes,0
+S3-048,Routine Clinic anxiety care,Referred to other appropriate care,1
+S3-048,Six-week pathway review,Completed,6
+S3-048,12-week research follow-up,Not completed,12
+S3-049,Enquiry,Completed,-2
+S3-049,Preliminary screen,Completed,-1
+S3-049,Eligibility/safety assessment,Completed,0
+S3-049,Evaluation consent/assent,Completed,0
+S3-049,Fixed configuration offered,Completed,0
+S3-049,Youth acceptance recorded,No,0
+S3-049,Parent endorsement recorded,Yes,0
+S3-049,Commencement,No,0
+S3-050,Enquiry,Completed,-2
+S3-050,Preliminary screen,Completed,-1
+S3-050,Eligibility/safety assessment,Completed,0
+S3-050,Evaluation consent/assent,Completed,0
+S3-050,Fixed configuration offered,Completed,0
+S3-050,Youth acceptance recorded,Yes,0
+S3-050,Parent endorsement recorded,Yes,0
+S3-050,Commencement,Yes,0
+S3-050,Routine Clinic anxiety care,Initiated/recorded descriptively,1
+S3-050,Six-week pathway review,Completed,6
+S3-050,12-week research follow-up,Completed,12
+S3-051,Enquiry,Completed,-2
+S3-051,Preliminary screen,Completed,-1
+S3-051,Eligibility/safety assessment,Completed,0
+S3-051,Evaluation consent/assent,Completed,0
+S3-051,Fixed configuration offered,Completed,0
+S3-051,Youth acceptance recorded,Yes,0
+S3-051,Parent endorsement recorded,Yes,0
+S3-051,Commencement,Yes,0
+S3-051,Routine Clinic anxiety care,Initiated/recorded descriptively,1
+S3-051,Six-week pathway review,Completed,6
+S3-051,12-week research follow-up,Not completed,12
+S3-052,Enquiry,Completed,-2
+S3-052,Preliminary screen,Completed,-1
+S3-052,Eligibility/safety assessment,Completed,0
+S3-052,Evaluation consent/assent,Completed,0
+S3-052,Fixed configuration offered,Completed,0
+S3-052,Youth acceptance recorded,No,0
+S3-052,Parent endorsement recorded,Yes,0
+S3-052,Commencement,No,0
+S3-053,Enquiry,Completed,-2
+S3-053,Preliminary screen,Completed,-1
+S3-053,Eligibility/safety assessment,Completed,0
+S3-053,Evaluation consent/assent,Completed,0
+S3-053,Fixed configuration offered,Completed,0
+S3-053,Youth acceptance recorded,No,0
+S3-053,Parent endorsement recorded,Yes,0
+S3-053,Commencement,No,0
+S3-054,Enquiry,Completed,-2
+S3-054,Preliminary screen,Completed,-1
+S3-054,Eligibility/safety assessment,Completed,0
+S3-054,Evaluation consent/assent,Completed,0
+S3-054,Fixed configuration offered,Completed,0
+S3-054,Youth acceptance recorded,Yes,0
+S3-054,Parent endorsement recorded,Yes,0
+S3-054,Commencement,Yes,0
+S3-054,Routine Clinic anxiety care,Referred to other appropriate care,1
+S3-054,Six-week pathway review,Completed,6
+S3-054,12-week research follow-up,Not completed,12
+S3-055,Enquiry,Completed,-2
+S3-055,Preliminary screen,Completed,-1
+S3-055,Eligibility/safety assessment,Completed,0
+S3-055,Evaluation consent/assent,Completed,0
+S3-055,Fixed configuration offered,Completed,0
+S3-055,Youth acceptance recorded,Yes,0
+S3-055,Parent endorsement recorded,Yes,0
+S3-055,Commencement,Yes,0
+S3-055,Routine Clinic anxiety care,Initiated/recorded descriptively,1
+S3-055,Six-week pathway review,Completed,6
+S3-055,12-week research follow-up,Not completed,12
+S3-056,Enquiry,Completed,-2
+S3-056,Preliminary screen,Completed,-1
+S3-056,Eligibility/safety assessment,Completed,0
+S3-056,Evaluation consent/assent,Completed,0
+S3-056,Fixed configuration offered,Completed,0
+S3-056,Youth acceptance recorded,No,0
+S3-056,Parent endorsement recorded,Yes,0
+S3-056,Commencement,No,0
+S3-057,Enquiry,Completed,-2
+S3-057,Preliminary screen,Completed,-1
+S3-057,Eligibility/safety assessment,Completed,0
+S3-057,Evaluation consent/assent,Completed,0
+S3-057,Fixed configuration offered,Completed,0
+S3-057,Youth acceptance recorded,Yes,0
+S3-057,Parent endorsement recorded,No,0
+S3-057,Commencement,No,0
+S3-058,Enquiry,Completed,-2
+S3-058,Preliminary screen,Completed,-1
+S3-058,Eligibility/safety assessment,Completed,0
+S3-058,Evaluation consent/assent,Completed,0
+S3-058,Fixed configuration offered,Completed,0
+S3-058,Youth acceptance recorded,Yes,0
+S3-058,Parent endorsement recorded,Yes,0
+S3-058,Commencement,Yes,0
+S3-058,Routine Clinic anxiety care,Initiated/recorded descriptively,1
+S3-058,Six-week pathway review,Completed,6
+S3-058,12-week research follow-up,Completed,12
+S3-059,Enquiry,Completed,-2
+S3-059,Preliminary screen,Completed,-1
+S3-059,Eligibility/safety assessment,Completed,0
+S3-059,Evaluation consent/assent,Completed,0
+S3-059,Fixed configuration offered,Completed,0
+S3-059,Youth acceptance recorded,No,0
+S3-059,Parent endorsement recorded,No,0
+S3-059,Commencement,No,0
+S3-060,Enquiry,Completed,-2
+S3-060,Preliminary screen,Completed,-1
+S3-060,Eligibility/safety assessment,Completed,0
+S3-060,Evaluation consent/assent,Completed,0
+S3-060,Fixed configuration offered,Completed,0
+S3-060,Youth acceptance recorded,Yes,0
+S3-060,Parent endorsement recorded,Yes,0
+S3-060,Commencement,No,0
+S3-061,Enquiry,Completed,-2
+S3-061,Preliminary screen,Completed,-1
+S3-061,Eligibility/safety assessment,Completed,0
+S3-061,Evaluation consent/assent,Completed,0
+S3-061,Fixed configuration offered,Completed,0
+S3-061,Youth acceptance recorded,Yes,0
+S3-061,Parent endorsement recorded,Yes,0
+S3-061,Commencement,Yes,0
+S3-061,Routine Clinic anxiety care,Initiated/recorded descriptively,1
+S3-061,Six-week pathway review,Completed,6
+S3-061,12-week research follow-up,Completed,12
+S3-062,Enquiry,Completed,-2
+S3-062,Preliminary screen,Completed,-1
+S3-062,Eligibility/safety assessment,Completed,0
+S3-062,Evaluation consent/assent,Completed,0
+S3-062,Fixed configuration offered,Completed,0
+S3-062,Youth acceptance recorded,Yes,0
+S3-062,Parent endorsement recorded,No,0
+S3-062,Commencement,No,0
+S3-063,Enquiry,Completed,-2
+S3-063,Preliminary screen,Completed,-1
+S3-063,Eligibility/safety assessment,Completed,0
+S3-063,Evaluation consent/assent,Completed,0
+S3-063,Fixed configuration offered,Completed,0
+S3-063,Youth acceptance recorded,Yes,0
+S3-063,Parent endorsement recorded,Yes,0
+S3-063,Commencement,Yes,0
+S3-063,Routine Clinic anxiety care,Initiated/recorded descriptively,1
+S3-063,Six-week pathway review,Completed,6
+S3-063,12-week research follow-up,Completed,12
+S3-064,Enquiry,Completed,-2
+S3-064,Preliminary screen,Completed,-1
+S3-064,Eligibility/safety assessment,Completed,0
+S3-064,Evaluation consent/assent,Completed,0
+S3-064,Fixed configuration offered,Completed,0
+S3-064,Youth acceptance recorded,Yes,0
+S3-064,Parent endorsement recorded,Yes,0
+S3-064,Commencement,Yes,0
+S3-064,Routine Clinic anxiety care,Initiated/recorded descriptively,1
+S3-064,Six-week pathway review,Completed,6
+S3-064,12-week research follow-up,Not completed,12
+S3-065,Enquiry,Completed,-2
+S3-065,Preliminary screen,Completed,-1
+S3-065,Eligibility/safety assessment,Completed,0
+S3-065,Evaluation consent/assent,Completed,0
+S3-065,Fixed configuration offered,Completed,0
+S3-065,Youth acceptance recorded,No,0
+S3-065,Parent endorsement recorded,Yes,0
+S3-065,Commencement,No,0
+S3-066,Enquiry,Completed,-2
+S3-066,Preliminary screen,Completed,-1
+S3-066,Eligibility/safety assessment,Completed,0
+S3-066,Evaluation consent/assent,Completed,0
+S3-066,Fixed configuration offered,Completed,0
+S3-066,Youth acceptance recorded,Yes,0
+S3-066,Parent endorsement recorded,Yes,0
+S3-066,Commencement,Yes,0
+S3-066,Routine Clinic anxiety care,Initiated/recorded descriptively,1
+S3-066,Six-week pathway review,Completed,6
+S3-066,12-week research follow-up,Completed,12
+S3-067,Enquiry,Completed,-2
+S3-067,Preliminary screen,Completed,-1
+S3-067,Eligibility/safety assessment,Completed,0
+S3-067,Evaluation consent/assent,Completed,0
+S3-067,Fixed configuration offered,Completed,0
+S3-067,Youth acceptance recorded,Yes,0
+S3-067,Parent endorsement recorded,Yes,0
+S3-067,Commencement,Yes,0
+S3-067,Routine Clinic anxiety care,Referred to other appropriate care,1
+S3-067,Six-week pathway review,Completed,6
+S3-067,12-week research follow-up,Completed,12
+S3-068,Enquiry,Completed,-2
+S3-068,Preliminary screen,Completed,-1
+S3-068,Eligibility/safety assessment,Completed,0
+S3-068,Evaluation consent/assent,Completed,0
+S3-068,Fixed configuration offered,Completed,0
+S3-068,Youth acceptance recorded,Yes,0
+S3-068,Parent endorsement recorded,No,0
+S3-068,Commencement,Yes,0
+S3-068,Routine Clinic anxiety care,No routine treatment started within 12 weeks,1
+S3-068,Six-week pathway review,Completed,6
+S3-068,12-week research follow-up,Completed,12
+S3-069,Enquiry,Completed,-2
+S3-069,Preliminary screen,Completed,-1
+S3-069,Eligibility/safety assessment,Completed,0
+S3-069,Evaluation consent/assent,Completed,0
+S3-069,Fixed configuration offered,Completed,0
+S3-069,Youth acceptance recorded,Yes,0
+S3-069,Parent endorsement recorded,Yes,0
+S3-069,Commencement,Yes,0
+S3-069,Routine Clinic anxiety care,Referred to other appropriate care,1
+S3-069,Six-week pathway review,Not completed,6
+S3-069,12-week research follow-up,Not completed,12
+S3-070,Enquiry,Completed,-2
+S3-070,Preliminary screen,Completed,-1
+S3-070,Eligibility/safety assessment,Completed,0
+S3-070,Evaluation consent/assent,Completed,0
+S3-070,Fixed configuration offered,Completed,0
+S3-070,Youth acceptance recorded,Yes,0
+S3-070,Parent endorsement recorded,Yes,0
+S3-070,Commencement,Yes,0
+S3-070,Routine Clinic anxiety care,Initiated/recorded descriptively,1
+S3-070,Six-week pathway review,Not completed,6
+S3-070,12-week research follow-up,Not completed,12
+S3-071,Enquiry,Completed,-2
+S3-071,Preliminary screen,Completed,-1
+S3-071,Eligibility/safety assessment,Completed,0
+S3-071,Evaluation consent/assent,Completed,0
+S3-071,Fixed configuration offered,Completed,0
+S3-071,Youth acceptance recorded,Yes,0
+S3-071,Parent endorsement recorded,Yes,0
+S3-071,Commencement,Yes,0
+S3-071,Routine Clinic anxiety care,Initiated/recorded descriptively,1
+S3-071,Six-week pathway review,Not completed,6
+S3-071,12-week research follow-up,Not completed,12
+S3-072,Enquiry,Completed,-2
+S3-072,Preliminary screen,Completed,-1
+S3-072,Eligibility/safety assessment,Completed,0
+S3-072,Evaluation consent/assent,Completed,0
+S3-072,Fixed configuration offered,Completed,0
+S3-072,Youth acceptance recorded,Yes,0
+S3-072,Parent endorsement recorded,Yes,0
+S3-072,Commencement,Yes,0
+S3-072,Routine Clinic anxiety care,Initiated/recorded descriptively,1
+S3-072,Six-week pathway review,Not completed,6
+S3-072,12-week research follow-up,Not completed,12
+S3-073,Enquiry,Completed,-2
+S3-073,Preliminary screen,Completed,-1
+S3-073,Eligibility/safety assessment,Completed,0
+S3-073,Evaluation consent/assent,Completed,0
+S3-073,Fixed configuration offered,Completed,0
+S3-073,Youth acceptance recorded,No,0
+S3-073,Parent endorsement recorded,No,0
+S3-073,Commencement,No,0
+S3-074,Enquiry,Completed,-2
+S3-074,Preliminary screen,Completed,-1
+S3-074,Eligibility/safety assessment,Completed,0
+S3-074,Evaluation consent/assent,Completed,0
+S3-074,Fixed configuration offered,Completed,0
+S3-074,Youth acceptance recorded,Yes,0
+S3-074,Parent endorsement recorded,No,0
+S3-074,Commencement,Yes,0
+S3-074,Routine Clinic anxiety care,Initiated/recorded descriptively,1
+S3-074,Six-week pathway review,Not completed,6
+S3-074,12-week research follow-up,Not completed,12
+S3-075,Enquiry,Completed,-2
+S3-075,Preliminary screen,Completed,-1
+S3-075,Eligibility/safety assessment,Completed,0
+S3-075,Evaluation consent/assent,Completed,0
+S3-075,Fixed configuration offered,Completed,0
+S3-075,Youth acceptance recorded,Yes,0
+S3-075,Parent endorsement recorded,Yes,0
+S3-075,Commencement,Yes,0
+S3-075,Routine Clinic anxiety care,Initiated/recorded descriptively,1
+S3-075,Six-week pathway review,Not completed,6
+S3-075,12-week research follow-up,Not completed,12
+S3-076,Enquiry,Completed,-2
+S3-076,Preliminary screen,Completed,-1
+S3-076,Eligibility/safety assessment,Completed,0
+S3-076,Evaluation consent/assent,Completed,0
+S3-076,Fixed configuration offered,Completed,0
+S3-076,Youth acceptance recorded,No,0
+S3-076,Parent endorsement recorded,Yes,0
+S3-076,Commencement,No,0
+S3-077,Enquiry,Completed,-2
+S3-077,Preliminary screen,Completed,-1
+S3-077,Eligibility/safety assessment,Completed,0
+S3-077,Evaluation consent/assent,Completed,0
+S3-077,Fixed configuration offered,Completed,0
+S3-077,Youth acceptance recorded,Yes,0
+S3-077,Parent endorsement recorded,No,0
+S3-077,Commencement,Yes,0
+S3-077,Routine Clinic anxiety care,Initiated/recorded descriptively,1
+S3-077,Six-week pathway review,Not completed,6
+S3-077,12-week research follow-up,Not completed,12
+S3-078,Enquiry,Completed,-2
+S3-078,Preliminary screen,Completed,-1
+S3-078,Eligibility/safety assessment,Completed,0
+S3-078,Evaluation consent/assent,Completed,0
+S3-078,Fixed configuration offered,Completed,0
+S3-078,Youth acceptance recorded,Yes,0
+S3-078,Parent endorsement recorded,Yes,0
+S3-078,Commencement,Yes,0
+S3-078,Routine Clinic anxiety care,Initiated/recorded descriptively,1
+S3-078,Six-week pathway review,Not completed,6
+S3-078,12-week research follow-up,Completed,12
+S3-079,Enquiry,Completed,-2
+S3-079,Preliminary screen,Completed,-1
+S3-079,Eligibility/safety assessment,Completed,0
+S3-079,Evaluation consent/assent,Completed,0
+S3-079,Fixed configuration offered,Completed,0
+S3-079,Youth acceptance recorded,Yes,0
+S3-079,Parent endorsement recorded,Yes,0
+S3-079,Commencement,Yes,0
+S3-079,Routine Clinic anxiety care,Referred to other appropriate care,1
+S3-079,Six-week pathway review,Not completed,6
+S3-079,12-week research follow-up,Not completed,12
+S3-080,Enquiry,Completed,-2
+S3-080,Preliminary screen,Completed,-1
+S3-080,Eligibility/safety assessment,Completed,0
+S3-080,Evaluation consent/assent,Completed,0
+S3-080,Fixed configuration offered,Completed,0
+S3-080,Youth acceptance recorded,Yes,0
+S3-080,Parent endorsement recorded,Yes,0
+S3-080,Commencement,Yes,0
+S3-080,Routine Clinic anxiety care,Initiated/recorded descriptively,1
+S3-080,Six-week pathway review,Not completed,6
+S3-080,12-week research follow-up,Not completed,12
